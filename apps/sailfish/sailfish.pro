@@ -57,6 +57,12 @@ OTHER_FILES += \
     qml/pages/ResumeDialog.qml \
     qml/pages/YouTubeSendPage.qml
 
+isEmpty(VERSION) {
+    VERSION = $$system( egrep "^Version:\|^Release:" ../../rpm/harbour-kodimote.spec |tr -d "[A-Z][a-z]: " | tr "\\\n" "-" | sed "s/\.$//g" | tr -d "[:space:]")
+    message("VERSION is unset, assuming $$VERSION")
+}
+DEFINES += APP_VERSION=\\\"$$VERSION\\\"
+
 icon86.files += icons/86x86/harbour-kodimote.png
 icon86.path = /usr/share/icons/hicolor/86x86/apps
 

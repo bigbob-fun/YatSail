@@ -5,3 +5,5 @@ Name=Kodimote
 Icon=harbour-kodimote
 Exec=harbour-kodimote
 
+[X-Sailjail]
+Sandboxing=Disabled

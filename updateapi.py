@@ -1,4 +1,4 @@
-#!/usr/bin/python
+#!/usr/bin/python3
 
 import sys
 import httplib2
@@ -98,8 +98,8 @@ def format_data(data):
 def main():
     """Our main program"""
     # Config here:
-    host = "localhost"
-    port = 8080
+    host = "osmc"
+    port = 80
     outputfile = "doc/kodiapi.json"
     config_file = '.fetchapi_config.py'
     nextishost = 0

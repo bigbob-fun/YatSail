@@ -160,7 +160,6 @@ void Albums::detailsReceived(const QVariantMap &rsp)
         break;
     }
     item->setYear(details.value("year").toString());
-    qDebug() << "komtie";
     qDebug() << index(row, 0, QModelIndex());
     emit dataChanged(index(row, 0, QModelIndex()), index(row, 0, QModelIndex()));
 }
