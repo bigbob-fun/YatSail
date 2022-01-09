@@ -50,8 +50,7 @@ Page {
         PullDownMenu {
             id: mainMenu
 
-            ControlsMenuItem {
-            }
+            ControlsMenuItem {}
 
             MenuItem {
                 text: qsTr("Play YouTube URL")
@@ -138,7 +137,7 @@ Page {
                         id: mainText
                         text: title
                         font.pixelSize: 26 * appWindow.sizeRatio
-                        width: listView.width - durationLabel.width
+                        width: listView.width - durationLabel.width - (Theme.paddingLarge * 2)
                         truncationMode: TruncationMode.Fade
                         color: listItem.highlighted ? Theme.highlightColor : Theme.primaryColor
                         states: [
@@ -176,8 +175,7 @@ Page {
                 }
             }
 
-            VerticalScrollDecorator {
-            }
+            VerticalScrollDecorator {}
         }
     }
 }
