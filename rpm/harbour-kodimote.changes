@@ -1,3 +1,5 @@
+* Thu Jan 13 2021 Arno Dekker <email@me.com> 2.2.3-1
+- Do not overlap song info and duration on Current Playlist for longer texts
 * Wed Nov 17 2021 Arno Dekker <email@me.com> 2.2.2-1
 - Opt out of sailjail
 - Small mpris2 fix by Accumulator

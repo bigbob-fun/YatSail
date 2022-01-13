@@ -137,7 +137,7 @@ Page {
                         id: mainText
                         text: title
                         font.pixelSize: 26 * appWindow.sizeRatio
-                        width: listView.width - durationLabel.width - (Theme.paddingLarge * 2)
+                        width: parent.width - Theme.paddingLarge
                         truncationMode: TruncationMode.Fade
                         color: listItem.highlighted ? Theme.highlightColor : Theme.primaryColor
                         states: [
@@ -158,7 +158,7 @@ Page {
                         font.weight: Font.Light
                         font.pixelSize: 24 * appWindow.sizeRatio
                         color: Theme.secondaryColor
-                        width: listView.width - durationLabel.width
+                        width: parent.width - Theme.paddingLarge
                         truncationMode: TruncationMode.Fade
                         visible: text != ""
                     }
