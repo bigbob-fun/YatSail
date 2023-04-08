@@ -1,4 +1,6 @@
-* Thu Jan 13 2021 Arno Dekker <email@me.com> 2.2.3-1
+* Sun Feb 05 2023 Arno Dekker <email@me.com> 2.2.4-1
+- Changed some icons that where removed in SFOS 4.5
+* Thu Jan 13 2022 Arno Dekker <email@me.com> 2.2.3-1
 - Do not overlap song info and duration on Current Playlist for longer texts
 * Wed Nov 17 2021 Arno Dekker <email@me.com> 2.2.2-1
 - Opt out of sailjail

@@ -205,7 +205,7 @@ CoverBackground {
             }
             PropertyChanges {
                 target: rightAction
-                iconSource: "image://theme/icon-l-video"
+                iconSource: "image://theme/icon-m-video"
                 onTriggered: browseVideo()
             }
         },

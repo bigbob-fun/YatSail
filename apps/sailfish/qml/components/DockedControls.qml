@@ -261,7 +261,7 @@ DockedPanel {
             }
 
             Switch {
-                icon.source: "image://theme/icon-l-speaker"
+                icon.source: "image://theme/icon-m-speaker"
                 visible: kodi.state == "video"
                 checked: true
                 automaticCheck: false

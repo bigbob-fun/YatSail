@@ -255,7 +255,7 @@ Page {
             hasMenu: true
         }
         ListElement {
-            icon: "image://theme/icon-l-video"
+            icon: "image://theme/icon-m-video"
             subtitle: ""
             mode: "library"
             target: "video"
