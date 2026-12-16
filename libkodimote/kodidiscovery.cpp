@@ -296,7 +296,13 @@ void KodiDiscovery::parseDatagram(const QByteArray &datagram, int &index, Record
     index += 4;
 
     if (host && serviceName.contains("_xbmc-jsonrpc._tcp.local")) {
-        host->setHostname(serviceName.remove("._xbmc-jsonrpc._tcp.local"));
+        QString hostname = serviceName.remove("._xbmc-jsonrpc._tcp.local");
+        // Some Kodi versions append the service to the device name, e.g. "livingroom jsonrpc-tcp"
+        const QString suffix(" jsonrpc-tcp");
+        if (hostname.endsWith(suffix)) {
+            hostname.chop(suffix.length());
+        }
+        host->setHostname(hostname);
         host->setKodiJsonrpcSupported(true);
     }
 
