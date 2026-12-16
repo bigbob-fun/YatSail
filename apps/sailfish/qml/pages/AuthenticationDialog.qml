@@ -57,13 +57,14 @@ Dialog {
             width: parent.width
             placeholderText: qsTr("Username")
             label: qsTr("Username")
+            inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
 
             EnterKey.enabled: text.length > 0
             EnterKey.iconSource: "image://theme/icon-m-enter-next"
             EnterKey.onClicked: password.focus = true
         }
 
-        TextField {
+        PasswordField {
             id: password
             width: parent.width
             placeholderText: qsTr("Password")
