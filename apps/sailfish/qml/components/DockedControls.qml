@@ -50,7 +50,9 @@ DockedPanel {
 
     onHideTemporaryChanged: {
         if (hideTemporary) {
-            _opened = open
+            if (open) {
+                _opened = true
+            }
             hide(true)
         } else {
             if (_opened && player) {
@@ -84,7 +86,7 @@ DockedPanel {
             var isDialog = pageStack.currentPage.hasOwnProperty(
                         '__silica_dialog')
             if (_dialogOpen) {
-                if (!isDialog && _opened && player) {
+                if (!isDialog && _opened && player && !hideTemporary) {
                     show()
                 }
             } else if (isDialog) {

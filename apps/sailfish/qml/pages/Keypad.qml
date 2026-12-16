@@ -48,12 +48,8 @@ Page {
                                 && settings.introStep >= Settings.IntroStepDone
                                 && isPortrait && !usePictureControls
 
-    function updateDockedControls() {
-        dockedControls.hideTemporary = status === PageStatus.Active
-                && (remoteLayout || settings.introStep < Settings.IntroStepDone)
-    }
+    property bool hideDockedControls: remoteLayout || settings.introStep < Settings.IntroStepDone
 
-    onRemoteLayoutChanged: updateDockedControls()
     onPlayerChanged: {
         if (player) {
             player.timerActive = timerActive
@@ -72,7 +68,6 @@ Page {
     }
 
     onStatusChanged: {
-        updateDockedControls()
         if (status === PageStatus.Active) {
             pageStack.pushAttached("NowPlayingPage.qml")
         }
@@ -82,11 +77,6 @@ Page {
         if (player) {
             player.timerActive = timerActive
         }
-    }
-
-    Connections {
-        target: settings
-        onIntroStepChanged: updateDockedControls()
     }
 
     RemotePad {

@@ -85,6 +85,11 @@ void Keys::fullscreen()
     executeAction("fullscreen");
 }
 
+void Keys::aspectRatio()
+{
+    executeAction("aspectratio");
+}
+
 void Keys::backspace()
 {
     executeAction("backspace");

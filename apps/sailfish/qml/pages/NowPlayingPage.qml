@@ -37,7 +37,26 @@ Page {
                                 || cover.status === Cover.Active)
                                && cover.status !== Cover.Deactivating
 
+    // Full page view with its own controls. Landscape keeps the other layout.
+    property bool remoteLayout: settings.arrowButtonsEnabled && isPortrait
+    property bool hideDockedControls: remoteLayout
+
+    function selectMedia(model, index, supportsOff, callback) {
+        var dialog = pageStack.push(Qt.resolvedUrl("MediaSelectionDialog.qml"), {
+                                        "mediaModel": model,
+                                        "currentIndex": index,
+                                        "supportsOff": supportsOff
+                                    })
+        dialog.accepted.connect(function () { callback(dialog.currentIndex) })
+        if (supportsOff) {
+            dialog.rejected.connect(function () { callback(-1) })
+        }
+    }
+
     onPlayerChanged: {
+        if (player) {
+            player.timerActive = timerActive
+        }
         if (player === null) {
 
             //pop immediately to prevent the empty page being shown during the pop animation
@@ -52,11 +71,45 @@ Page {
     }
 
     onTimerActiveChanged: {
-        player.timerActive = timerActive
+        if (player) {
+            player.timerActive = timerActive
+        }
     }
 
     SilicaFlickable {
         anchors.fill: parent
+        visible: nowPlayingPage.remoteLayout
+        contentHeight: height
+
+        PullDownMenu {
+            MenuItem {
+                text: qsTr("Play YouTube URL")
+                onClicked: pageStack.push(Qt.resolvedUrl("YouTubeSendPage.qml"))
+            }
+        }
+
+        NowPlayingPad {
+            width: parent.width
+            height: nowPlayingPage.height
+            player: nowPlayingPage.player
+            isAudio: kodi.state === "audio"
+            repeatActive: !!player && player.repeat !== Player.RepeatNone
+            repeatOne: !!player && player.repeat === Player.RepeatOne
+            onPlaylistClicked: pageStack.navigateForward()
+            onAudioTrackClicked: nowPlayingPage.selectMedia(player.audiostreams, player.currentAudiostream, false,
+                                                            function (index) { player.currentAudiostream = index })
+            onSubtitleClicked: nowPlayingPage.selectMedia(player.subtitles, player.currentSubtitle, true,
+                                                          function (index) { player.currentSubtitle = index })
+            onAspectRatioClicked: kodi.keys().aspectRatio()
+            onRepeatClicked: player.repeat = player.repeat === Player.RepeatNone ? Player.RepeatOne
+                                             : player.repeat === Player.RepeatOne ? Player.RepeatAll
+                                                                                  : Player.RepeatNone
+        }
+    }
+
+    SilicaFlickable {
+        anchors.fill: parent
+        visible: !nowPlayingPage.remoteLayout
         // Tell SilicaFlickable the height of its content.
         contentHeight: column.height
 

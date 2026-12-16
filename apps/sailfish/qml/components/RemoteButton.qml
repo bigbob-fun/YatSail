@@ -25,6 +25,7 @@ MouseArea {
     property string iconName
     property bool accent: false
     property bool flat: false
+    property bool round: false
     property bool repeats: false
     property real iconScale: 0.6
 
@@ -60,9 +61,10 @@ MouseArea {
     Rectangle {
         anchors.fill: parent
         visible: !root.flat || root._down
-        radius: Math.min(width * 0.2, Theme.paddingLarge)
+        radius: root.round ? width / 2 : Math.min(width * 0.2, Theme.paddingLarge)
         color: root._down ? Theme.rgba(Theme.highlightBackgroundColor, 0.5)
-                          : Theme.rgba(Theme.primaryColor, 0.1)
+                          : root.round ? Theme.rgba(Theme.primaryColor, 0.2)
+                                       : Theme.rgba(Theme.primaryColor, 0.1)
     }
 
     HighlightImage {

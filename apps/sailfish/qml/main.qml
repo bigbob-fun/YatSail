@@ -99,6 +99,8 @@ ApplicationWindow {
 
     DockedControls {
         id: dockedControls
+        // Pages with their own player controls
+        hideTemporary: !!pageStack.currentPage && pageStack.currentPage.hideDockedControls === true
     }
 
     ShareTarget {

@@ -43,6 +43,7 @@ public slots:
     void info();
     void procinfo();
     void fullscreen();
+    void aspectRatio();
     void backspace();
     void previousMenu();
     void sendText(QString text, bool done = true);
