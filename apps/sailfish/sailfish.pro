@@ -53,6 +53,7 @@ OTHER_FILES += \
     qml/components/ChannelDetails.qml \
     qml/components/DockedControls.qml \
     qml/components/ControlsMenuItem.qml \
+    qml/components/ShareTarget.qml \
     qml/pages/ProfileSelectionDialog.qml \
     qml/pages/ResumeDialog.qml \
     qml/pages/YouTubeSendPage.qml
@@ -78,4 +79,8 @@ icon172.path = /usr/share/icons/hicolor/172x172/apps
 icon256.files += icons/256x256/harbour-kodimote.png
 icon256.path = /usr/share/icons/hicolor/256x256/apps
 
-INSTALLS += icon86 icon108 icon128 icon172 icon256
+# Lets the share menu start the application, sailjaild only does this for sandboxed ones
+dbus_service.files += harbour-kodimote.harbour-kodimote.service
+dbus_service.path = /usr/share/dbus-1/services
+
+INSTALLS += dbus_service icon86 icon108 icon128 icon172 icon256

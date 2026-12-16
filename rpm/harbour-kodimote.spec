@@ -21,6 +21,7 @@ License:    GPL
 URL:        http://notyetthere.org/maemomeego/xbmcremote/
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
+Requires:   nemo-qml-plugin-dbus-qt5
 BuildRequires:  pkgconfig(sailfishapp) >= 1.0.2
 BuildRequires:  pkgconfig(Qt5Core)
 BuildRequires:  pkgconfig(Qt5Qml)
@@ -71,6 +72,7 @@ desktop-file-install --delete-original       \
 %attr(755,root,root) %{_bindir}/%{name}
 %{_datadir}/%{name}
 %{_datadir}/applications/%{name}.desktop
+%{_datadir}/dbus-1/services/%{name}.%{name}.service
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 # >> files
 # << files

@@ -4,6 +4,21 @@ X-Nemo-Application-Type=silica-qt5
 Name=Kodimote
 Icon=harbour-kodimote
 Exec=harbour-kodimote
+X-Share-Methods=play;
+
+[X-Share Method play]
+Description=Play on Kodi
+Description[de]=Auf Kodi abspielen
+Description[es]=Reproducir en Kodi
+Description[fr]=Lire sur Kodi
+Description[nl]=Afspelen op Kodi
+Capabilities=text/x-url;text/plain
+SupportsMultipleFiles=no
 
 [X-Sailjail]
 Sandboxing=Disabled
+# The share framework calls OrganizationName.ApplicationName on D-Bus. These are
+# the names libsailfishapp already uses for an unsandboxed app, so the location
+# of the settings does not change.
+OrganizationName=harbour-kodimote
+ApplicationName=harbour-kodimote

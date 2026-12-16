@@ -101,6 +101,14 @@ ApplicationWindow {
         id: dockedControls
     }
 
+    ShareTarget {
+        onLinkShared: {
+            appWindow.activate()
+            // When not connected yet, the link is played as soon as a connection is made
+            protocolManager.execute(link)
+        }
+    }
+
     Keys.onVolumeDownPressed: {
         kodi.volumeDown()
     }
