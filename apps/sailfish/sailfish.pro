@@ -36,6 +36,7 @@ OTHER_FILES += \
     qml/components/ArrowButtons.qml \
     qml/components/RemoteButton.qml \
     qml/components/RemotePad.qml \
+    qml/components/TouchPad.qml \
     qml/pages/PowerPage.qml \
     qml/pages/SendTextDialog.qml \
     qml/icons/icon-cover-stop.png \

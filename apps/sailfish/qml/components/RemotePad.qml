@@ -223,19 +223,22 @@ Item {
             onOkPressed: root.keys.select()
         }
 
-        Loader {
-            width: parent.width
-            active: root.touchMode
-            source: active ? "GesturePad.qml" : ""
-            onLoaded: {
-                item.arrowButtons = false
-                item.centerClicked.connect(root.keys.select)
-            }
+        TouchPad {
+            anchors.fill: parent
+            visible: root.touchMode
+            onFeedback: root.feedback()
+            onUpPressed: root.keys.up()
+            onDownPressed: root.keys.down()
+            onLeftPressed: root.keys.left()
+            onRightPressed: root.keys.right()
+            onOkPressed: root.keys.select()
+            onLongPressed: root.keys.contextMenu()
         }
 
         RemoteButton {
-            width: 195 * root.u
-            height: root.touchMode ? 120 * root.u : width
+            width: (root.touchMode ? 90 : 195) * root.u
+            height: width
+            opacity: root.touchMode ? 0.5 : 1
             anchors.left: parent.left
             anchors.bottom: parent.bottom
             flat: true
