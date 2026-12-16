@@ -85,6 +85,7 @@ public:
     KodiHost *connectedHost();
     bool connecting();
     bool connected();
+    int apiVersionMajor() const;
     QString connectionError();
     void disconnectFromHost();
     void setAuthCredentials(const QString &username, const QString &password);

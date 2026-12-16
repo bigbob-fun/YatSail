@@ -101,6 +101,11 @@ bool connected()
     return instance()->connected();
 }
 
+int apiVersionMajor()
+{
+    return instance()->apiVersionMajor();
+}
+
 QString connectionError()
 {
     return instance()->connectionError();
@@ -676,6 +681,11 @@ void KodiConnectionPrivate::downloadFinished()
 bool KodiConnectionPrivate::connected()
 {
     return m_connected;
+}
+
+int KodiConnectionPrivate::apiVersionMajor() const
+{
+    return m_kodiVersionMajor;
 }
 
 QString KodiConnectionPrivate::connectionError()

@@ -38,6 +38,8 @@ void disconnectFromHost();
 void setAuthCredentials(const QString &username, const QString &password);
 
 bool connected();
+// Major version of the JSON-RPC API of the connected host
+int apiVersionMajor();
 QString connectionError();
 
 bool active();

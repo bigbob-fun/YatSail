@@ -662,21 +662,7 @@ void Player::setTimerActive(bool active)
 
 void Player::seek(double percentage)
 {
-    if(m_seeking) {
-        return;
-    }
-
-    QTime position = calculateTime(percentage);
-    QVariantMap params;
-    params.insert("playerid", playerId());
-    QVariantMap time;
-    time.insert("hours", position.hour());
-    time.insert("minutes", position.minute());
-    time.insert("seconds", position.second());
-    params.insert("value", time);
-
-    m_seeking = true;
-    KodiConnection::sendCommand("Player.Seek", params);
+    seek(calculateTime(percentage));
 }
 
 void Player::seek(QTime time)
@@ -685,14 +671,22 @@ void Player::seek(QTime time)
         return;
     }
 
-    QVariantMap params;
-    params.insert("playerid", playerId());
     QVariantMap position;
     position.insert("hours", time.hour());
     position.insert("minutes", time.minute());
-    position.insert("hours", time.hour());
+    position.insert("seconds", time.second());
     position.insert("milliseconds", time.msec());
-    params.insert("value", position);
+
+    QVariantMap params;
+    params.insert("playerid", playerId());
+    if (KodiConnection::apiVersionMajor() >= 12) {
+        // Since Kodi 19 the position is wrapped in an object
+        QVariantMap value;
+        value.insert("time", position);
+        params.insert("value", value);
+    } else {
+        params.insert("value", position);
+    }
 
     m_seeking = true;
     KodiConnection::sendCommand("Player.Seek", params);
