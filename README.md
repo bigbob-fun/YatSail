@@ -1,22 +1,58 @@
-# Kodimote
-Unofficial remote control application for Kodi
+# YatSail
 
-Kodimote is an application that puts you in control of your XBMC or Kodi box using mobile devices. You can browse the library, create playlists and view/control the currently played media.
+A remote control for [Kodi](https://kodi.tv) on Sailfish OS, based on [Kodimote](https://github.com/a-dekker/kodimote).
 
-__These include__:
-- Browse Audio/Video Library/Filesystem, Pictures and TV Channels, including add-on sources
-- Play Audio/Video/Pictures
-- Add/Remove songs/videos to/from playlist
-- Key input (Left, Right, OK, Back etc.)
-- Play/Pause, Skip, Fast Forward/Backward, Repeat, Shuffle
-- Subtitle and audio track selection
-- Volume (allows you to define custom commands if you have an external amplifier that cannot controlled directly through Kodi).
-- Automatically lowers volume or pauses videos and music during calls.
-- Wake on Lan to wake up your Kodi host
-- Media artwork and extended details
-- Send YouTube url to Kodi
+YatSail keeps everything Kodimote does and adds new screens, inspired by the layout of Yatse on Android.
 
+![Remote with buttons, touch pad and now playing screen](doc/screenshots/yatsail.png)
 
-The supported versions of XBMC are both v12 Frodo, v13 Gotham, and Kodi v14 Helix an newer.
+## Added to Kodimote 2.2.4
 
-_This application uses the XBMC/Kodi API but is not affiliated with Team Kodi and/or the XBMC Foundation in any way._
+- **Remote with buttons**: arrows, OK, back, volume, mute, menu, full screen, info, text input, and shortcuts to movies, TV shows, music and pictures.
+- **Touch pad**: swipe for the arrows, hold after a swipe to repeat, tap for OK, press and hold for the context menu. The icon at the bottom right switches between the buttons and the touch pad.
+- **Now playing screen**: full page artwork, position, repeat, shuffle, audio track, subtitles and aspect ratio.
+- **Share menu**: share a link from the browser and choose "Play on Kodi". It handles direct video links and YouTube links (these need the YouTube add-on in Kodi).
+- **Fixes**: finding some Kodi hosts on the network, seeking with Kodi 19 and later, and the password is now masked.
+- **French**: complete translation.
+
+The new screens are used in portrait. In landscape, YatSail shows the Kodimote screens. You can go back to the Kodimote remote in the settings.
+
+## From Kodimote
+
+- Browse the audio and video libraries, files, pictures, TV channels and add-ons
+- Create and edit playlists
+- Wake up the Kodi host with Wake on LAN
+- Lower the volume or pause during phone calls
+
+## Install
+
+YatSail installs next to Kodimote and has its own settings. Install the RPM, then enable these options in the Services settings of Kodi:
+
+- Allow remote control via HTTP
+- Allow remote control from applications on other systems
+- Announce services to other systems (to find Kodi automatically)
+
+Developed and tested on a Jolla Phone (2026) with Sailfish OS 5.2 (aarch64) and Kodi 22 RC2.
+
+## Build
+
+With the Sailfish SDK:
+
+```
+sfdk config target=SailfishOS-5.2.0.22-aarch64
+sfdk build
+```
+
+Only the Sailfish OS application is maintained here. The other applications in `apps/` come from Kodimote and are unchanged.
+
+## Credits and license
+
+Kodimote was written by Michael Zanetti, Robert Meijers, Sander van Grieken, Arno Dekker and its other contributors. The full history is kept in this repository.
+
+The icons of the new screens and the YatSail icon were drawn for this project.
+
+YatSail is free software under the GNU General Public License, version 3 or later. See [COPYING](COPYING).
+
+YatSail is not affiliated with Kodimote, Yatse, Team Kodi or the XBMC Foundation.
+
+*(Written with help from Claude Code; tested and checked by me.)*

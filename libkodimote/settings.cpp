@@ -215,7 +215,7 @@ void Settings::setHapticsEnabled(bool enabled)
 bool Settings::arrowButtonsEnabled() const
 {
     QSettings settings;
-    return settings.value("ArrowButtonsEnabled", false).toBool();
+    return settings.value("ArrowButtonsEnabled", true).toBool();
 }
 
 void Settings::setArrowButtonsEnabled(bool enabled)
@@ -254,7 +254,7 @@ void Settings::setOrientation(int orientationNbr)
 Settings::IntroStep Settings::introStep() const
 {
     QSettings settings;
-    return (IntroStep)settings.value("IntroStep", 0).toInt();
+    return (IntroStep)settings.value("IntroStep", IntroStepDone).toInt();
 }
 
 void Settings::setIntroStep(IntroStep introStep)

@@ -24,7 +24,7 @@ import QtQuick 2.2
 import Nemo.DBus 2.0
 
 // Receives links from the Sailfish OS share menu, see the "X-Share Method play"
-// section in harbour-kodimote.desktop.
+// section in harbour-yatsail.desktop.
 //
 // This implements the D-Bus interface directly instead of using ShareProvider
 // from Sailfish.Share. The browser shares a link as "linkTitle" and "status",
@@ -35,7 +35,7 @@ DBusAdaptor {
 
     signal linkShared(string link)
 
-    service: "harbour-kodimote.harbour-kodimote"
+    service: "harbour-yatsail.harbour-yatsail"
     path: "/share/play"
     iface: "org.sailfishos.share"
     xml: '<interface name="org.sailfishos.share">\n' +

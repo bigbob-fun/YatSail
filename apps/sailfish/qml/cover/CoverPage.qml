@@ -213,7 +213,7 @@ CoverBackground {
             when: !kodi.connected
             PropertyChanges {
                 target: description
-                text: qsTr("Kodimote") + "\n" + qsTr("Disconnected")
+                text: "YatSail\n" + qsTr("Disconnected")
             }
             PropertyChanges {
                 target: leftAction

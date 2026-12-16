@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
 X-Nemo-Application-Type=silica-qt5
-Name=Kodimote
-Icon=harbour-kodimote
-Exec=harbour-kodimote
+Name=YatSail
+Icon=harbour-yatsail
+Exec=harbour-yatsail
 X-Share-Methods=play;
 
 [X-Share Method play]
@@ -20,5 +20,5 @@ Sandboxing=Disabled
 # The share framework calls OrganizationName.ApplicationName on D-Bus. These are
 # the names libsailfishapp already uses for an unsandboxed app, so the location
 # of the settings does not change.
-OrganizationName=harbour-kodimote
-ApplicationName=harbour-kodimote
+OrganizationName=harbour-yatsail
+ApplicationName=harbour-yatsail

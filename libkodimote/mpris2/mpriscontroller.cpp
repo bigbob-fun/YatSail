@@ -31,7 +31,7 @@ MprisController::MprisController(ProtocolManager *protocols, PlatformHelper *pla
 {
     QDBusConnection bus = QDBusConnection::sessionBus();
 
-    bus.registerService("org.mpris.MediaPlayer2.kodimote");
+    bus.registerService("org.mpris.MediaPlayer2.yatsail");
     new MprisPlayer(protocols, this);
     new MprisApplication(protocols, platform, this);
 

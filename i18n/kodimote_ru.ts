@@ -874,7 +874,7 @@
         <translation>Подключение к %1...</translation>
     </message>
     <message>
-        <source>This version of Kodimote is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use Kodimote.</source>
+        <source>This version of YatSail is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use YatSail.</source>
         <translation>Данная версия Kodimote работает с XBMC версии Frodo (12.0) или более новой. Похоже, что вы подключились к более старой версии сервера. Обновите, пожалуйста, Kodi.</translation>
     </message>
     <message>

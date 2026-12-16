@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=harbour-yatsail.harbour-yatsail
+Exec=/usr/bin/invoker --type=silica-qt5 --single-instance --desktop-file=harbour-yatsail.desktop /usr/bin/harbour-yatsail

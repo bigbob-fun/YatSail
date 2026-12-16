@@ -62,14 +62,14 @@ QString MprisApplication::identity() const
     if (host && Kodi::instance()->connected()) {
         return tr("Kodi on %1").arg(host->hostname());
     } else {
-        return "Kodimote";
+        return "YatSail";
     }
 }
 
 QString MprisApplication::desktopEntry() const
 {
 #ifdef SAILFISH
-    return "harbour-kodimote";
+    return "harbour-yatsail";
 #else
     return "kodimote";
 #endif

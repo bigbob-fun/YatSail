@@ -1,7 +1,7 @@
 include(../../config.pri)
 include(../../i18n/i18n.pri)
 
-TARGET = harbour-kodimote
+TARGET = harbour-yatsail
 
 STORE = ""
 
@@ -27,7 +27,7 @@ HEADERS += \
 
 OTHER_FILES += \
     qml/cover/CoverPage.qml \
-    harbour-kodimote.desktop \
+    harbour-yatsail.desktop \
     qml/main.qml \
     qml/pages/MainPage.qml \
     qml/pages/AddHostDialog.qml \
@@ -66,28 +66,28 @@ OTHER_FILES += \
     qml/pages/YouTubeSendPage.qml
 
 isEmpty(VERSION) {
-    VERSION = $$system( egrep "^Version:\|^Release:" ../../rpm/harbour-kodimote.spec |tr -d "[A-Z][a-z]: " | tr "\\\n" "-" | sed "s/\.$//g" | tr -d "[:space:]")
+    VERSION = $$system( egrep "^Version:\|^Release:" ../../rpm/harbour-yatsail.spec |tr -d "[A-Z][a-z]: " | tr "\\\n" "-" | sed "s/\.$//g" | tr -d "[:space:]")
     message("VERSION is unset, assuming $$VERSION")
 }
 DEFINES += APP_VERSION=\\\"$$VERSION\\\"
 
-icon86.files += icons/86x86/harbour-kodimote.png
+icon86.files += icons/86x86/harbour-yatsail.png
 icon86.path = /usr/share/icons/hicolor/86x86/apps
 
-icon108.files += icons/108x108/harbour-kodimote.png
+icon108.files += icons/108x108/harbour-yatsail.png
 icon108.path = /usr/share/icons/hicolor/108x108/apps
 
-icon128.files += icons/128x128/harbour-kodimote.png
+icon128.files += icons/128x128/harbour-yatsail.png
 icon128.path = /usr/share/icons/hicolor/128x128/apps
 
-icon172.files += icons/172x172/harbour-kodimote.png
+icon172.files += icons/172x172/harbour-yatsail.png
 icon172.path = /usr/share/icons/hicolor/172x172/apps
 
-icon256.files += icons/256x256/harbour-kodimote.png
+icon256.files += icons/256x256/harbour-yatsail.png
 icon256.path = /usr/share/icons/hicolor/256x256/apps
 
 # Lets the share menu start the application, sailjaild only does this for sandboxed ones
-dbus_service.files += harbour-kodimote.harbour-kodimote.service
+dbus_service.files += harbour-yatsail.harbour-yatsail.service
 dbus_service.path = /usr/share/dbus-1/services
 
 INSTALLS += dbus_service icon86 icon108 icon128 icon172 icon256

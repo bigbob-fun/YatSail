@@ -297,7 +297,7 @@ void KodiConnectionPrivate::versionReceived(const QVariantMap &rsp)
     m_kodiVersionMajor = rsp.value("result").toMap().value("version").toMap().value("major").toInt();
     if(m_kodiVersionMajor < 6) {
         qDebug() << "WARNING! XBMC is too old or version field not valid! Some features might not work";
-        m_connectionError = tr("This version of Kodimote is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use Kodimote.");
+        m_connectionError = tr("This version of YatSail is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use YatSail.");
     } else {
         m_connected = true;
         m_connectionError.clear();

@@ -56,10 +56,10 @@ void EventClient::connectToHost(KodiHost *host)
     m_kodiHost.Bind(m_socket);
 
     if (!m_thumbnail.isEmpty()) {
-        CPacketHELO HeloPackage("Kodimote", ICON_PNG, m_thumbnail.toLatin1().data());
+        CPacketHELO HeloPackage("YatSail", ICON_PNG, m_thumbnail.toLatin1().data());
         HeloPackage.Send(m_socket, m_kodiHost);
     } else {
-        CPacketHELO HeloPackage("Kodimote", ICON_NONE);
+        CPacketHELO HeloPackage("YatSail", ICON_NONE);
         HeloPackage.Send(m_socket, m_kodiHost);
     }
 

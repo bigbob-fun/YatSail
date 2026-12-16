@@ -1,3 +1,0 @@
-[D-BUS Service]
-Name=harbour-kodimote.harbour-kodimote
-Exec=/usr/bin/invoker --type=silica-qt5 --single-instance --desktop-file=harbour-kodimote.desktop /usr/bin/harbour-kodimote

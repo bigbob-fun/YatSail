@@ -1165,7 +1165,7 @@
     </message>
     <message>
         <location filename="../libkodimote/kodiconnection.cpp" line="295"/>
-        <source>This version of Kodimote is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use Kodimote.</source>
+        <source>This version of YatSail is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use YatSail.</source>
         <translation>该版本Kodimote  需要配合  XBMCFrodo(v12)、XBMC Gotham(v13)或 Kodi Helix(v14)使用。似乎你连接到的是旧版 XBMC 。请更新 Kodi 的 XBMC 以使用 Kodimote 。</translation>
     </message>
     <message>

@@ -46,69 +46,24 @@ Dialog {
 
             Image {
                 anchors.horizontalCenter: parent.horizontalCenter
-                source: isLandscape ? (largeScreen ? "/usr/share/icons/hicolor/256x256/apps/harbour-kodimote.png" : "/usr/share/icons/hicolor/86x86/apps/harbour-kodimote.png") : (largeScreen ? "/usr/share/icons/hicolor/256x256/apps/harbour-kodimote.png" : "/usr/share/icons/hicolor/128x128/apps/harbour-kodimote.png")
+                source: isLandscape ? (largeScreen ? "/usr/share/icons/hicolor/256x256/apps/harbour-yatsail.png" : "/usr/share/icons/hicolor/86x86/apps/harbour-yatsail.png") : (largeScreen ? "/usr/share/icons/hicolor/256x256/apps/harbour-yatsail.png" : "/usr/share/icons/hicolor/128x128/apps/harbour-yatsail.png")
             }
             Label {
-                text: "Kodimote " + version
+                text: "YatSail " + version
                 font.pixelSize: Theme.fontSizeExtraLarge
                 anchors.horizontalCenter: parent.horizontalCenter
             }
 
-            Row {
-                anchors.right: parent.right
-                anchors.rightMargin: Theme.horizontalPageMargin
-                anchors.left: parent.left
-                anchors.leftMargin: Theme.horizontalPageMargin
-                spacing: (width / 2) * 0.2
-                Label {
-                    text: "Michael Zanetti"
-                    width: (parent.width / 2) * 0.95
-                    font.pixelSize: Theme.fontSizeExtraSmall
-                    font.underline: true
-                    color: Theme.highlightColor
-                    MouseArea {
-                        anchors.fill: parent
-                        onClicked: Qt.openUrlExternally(
-                                       "mailto:michael_zanetti@gmx.net?subject=Kodimote...")
-                    }
-                }
-                Label {
-                    text: "Robert Meijers"
-                    width: (parent.width / 2) * 0.95
-                    font.pixelSize: Theme.fontSizeExtraSmall
-                    font.underline: true
-                    color: Theme.highlightColor
-                    MouseArea {
-                        anchors.fill: parent
-                        onClicked: Qt.openUrlExternally(
-                                       "mailto:robert.meijers@gmail.com?subject=Kodimote...")
-                    }
-                }
-            }
-            Row {
-                anchors.right: parent.right
-                anchors.rightMargin: Theme.horizontalPageMargin
-                anchors.left: parent.left
-                anchors.leftMargin: Theme.horizontalPageMargin
-                spacing: (width / 2) * 0.2
-                Label {
-                    text: "Sander van Grieken"
-                    font.pixelSize: Theme.fontSizeExtraSmall
-                    font.underline: true
-                    width: (parent.width / 2) * 0.95
-                    color: Theme.highlightColor
-                    MouseArea {
-                        anchors.fill: parent
-                        onClicked: Qt.openUrlExternally(
-                                       "mailto:sander@outrightsolutions.nl?subject=Kodimote...")
-                    }
-                }
-                Label {
-                    text: "Arno Dekker"
-                    font.pixelSize: Theme.fontSizeExtraSmall
-                    width: (parent.width / 2) * 0.95
-                    color: Theme.highlightColor
-                }
+            Label {
+                width: parent.width - 2 * x
+                x: Theme.horizontalPageMargin
+                horizontalAlignment: Text.AlignHCenter
+                wrapMode: Text.WordWrap
+                font.pixelSize: Theme.fontSizeSmall
+                color: Theme.highlightColor
+                text: qsTr("Remote control for Kodi") + "\n\n"
+                      + qsTr("Based on Kodimote by %1").arg(
+                          "Michael Zanetti, Robert Meijers, Sander van Grieken, Arno Dekker")
             }
 
             Label {
@@ -130,28 +85,24 @@ Dialog {
                       + "along with this program.  If not, see http://www.gnu.org/licenses/."
             }
 
-            Row {
-                anchors.right: parent.right
-                anchors.rightMargin: Theme.horizontalPageMargin
-                anchors.left: parent.left
-                anchors.leftMargin: Theme.horizontalPageMargin
-                spacing: (width / 2) * 0.1
-                height: Theme.itemSizeMedium + Theme.paddingMedium
+            ButtonLayout {
                 Button {
-                    id: donateButton
-                    anchors.bottom: parent.bottom
-                    width: (parent.width / 2) * 0.95
-                    text: qsTr("Donate")
-                    onClicked: Qt.openUrlExternally(
-                                   "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CWFYRZH8XNYF2")
+                    text: qsTr("Source code")
+                    onClicked: Qt.openUrlExternally("https://github.com/bigbob-fun/YatSail")
                 }
                 Button {
-                    anchors.bottom: parent.bottom
-                    width: (parent.width / 2) * 0.95
-                    text: qsTr("Flattr")
-                    onClicked: Qt.openUrlExternally(
-                                   "http://flattr.com/thing/412274/Kodimote")
+                    text: "Kodimote"
+                    onClicked: Qt.openUrlExternally("https://github.com/a-dekker/kodimote")
                 }
+            }
+
+            Label {
+                width: parent.width - 2 * x
+                x: Theme.horizontalPageMargin
+                wrapMode: Text.WordWrap
+                font.pixelSize: Theme.fontSizeExtraSmall
+                color: Theme.secondaryColor
+                text: qsTr("YatSail is not affiliated with Kodimote, Yatse, Team Kodi or the XBMC Foundation.")
             }
         }
     }

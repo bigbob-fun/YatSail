@@ -1,3 +1,13 @@
+* Wed Dec 16 2026 COLIN Stephane <bigbob.fun@gmail.com> 1.0.0-1
+- First version of YatSail, based on Kodimote 2.2.4
+- Full page remote with buttons, and a touch pad
+- Full page now playing view
+- Play on Kodi entry in the share menu
+- Fix finding Kodi hosts that announce their address in additional records
+- Fix seeking with Kodi 19 and later
+- Mask the password when authenticating
+- Accept youtu.be, shorts and live links as YouTube links
+- Complete the French translation
 * Sun Feb 05 2023 Arno Dekker <email@me.com> 2.2.4-1
 - Changed some icons that where removed in SFOS 4.5
 * Thu Jan 13 2022 Arno Dekker <email@me.com> 2.2.3-1

@@ -4,105 +4,96 @@
 <context>
     <name>AboutDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AboutDialog.qml" line="144"/>
-        <location filename="../apps/generic/ui/aboutdialog.cpp" line="73"/>
-        <source>Donate</source>
-        <translation>Faire un don</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/AboutDialog.qml" line="151"/>
-        <location filename="../apps/generic/ui/aboutdialog.cpp" line="77"/>
-        <source>Flattr</source>
-        <translation>Flattr</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/AboutDialog.qml" line="78"/>
-        <location filename="../apps/generic/ui/aboutdialog.cpp" line="69"/>
-        <source>Close</source>
-        <translation>Fermer</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/AboutDialog.qml" line="44"/>
-        <location filename="../apps/generic/ui/aboutdialog.cpp" line="36"/>
+        <location filename="../apps/sailfish/qml/pages/AboutDialog.qml" line="+44"/>
         <source>About</source>
         <translation>À propos</translation>
     </message>
     <message>
-        <location filename="../apps/generic/ui/aboutdialog.cpp" line="60"/>
-        <source>Copyright</source>
-        <translation>Copyright</translation>
+        <location line="+20"/>
+        <source>Remote control for Kodi</source>
+        <translation>Télécommande pour Kodi</translation>
     </message>
     <message>
-        <location filename="../apps/generic/ui/aboutdialog.cpp" line="63"/>
-        <source>Thanks to</source>
-        <translation>Remerciements à</translation>
+        <location line="+1"/>
+        <source>Based on Kodimote by %1</source>
+        <translation>D&apos;après Kodimote, de %1</translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Source code</source>
+        <translation>Code source</translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>YatSail is not affiliated with Kodimote, Yatse, Team Kodi or the XBMC Foundation.</source>
+        <translation>YatSail n&apos;est affilié ni à Kodimote, ni à Yatse, ni à la Team Kodi, ni à la XBMC Foundation.</translation>
     </message>
 </context>
 <context>
     <name>AddHostDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="53"/>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="54"/>
+        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="+53"/>
+        <location line="+1"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="90"/>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="91"/>
+        <location line="+36"/>
+        <location line="+1"/>
         <source>Hostname or IP Address</source>
         <translation>Nom d&apos;hôte ou adresse IP</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="103"/>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="104"/>
+        <location line="+12"/>
+        <location line="+1"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="116"/>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="117"/>
+        <location line="+12"/>
+        <location line="+1"/>
         <source>Mac Address</source>
         <translation>Adresse MAC</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="125"/>
+        <location line="+8"/>
         <source>Volume</source>
         <translation>Volume</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="133"/>
+        <location line="+8"/>
         <source>Control type</source>
         <translation>Type de contrôle</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="137"/>
+        <location line="+4"/>
         <source>Custom stepping</source>
         <translation>Défilement personnalisé</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="140"/>
+        <location line="+3"/>
         <source>Up or down</source>
         <translation>Haut ou bas</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="143"/>
+        <location line="+3"/>
         <source>Custom script</source>
         <translation>Script personnalisé</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="155"/>
+        <location line="+12"/>
         <source>Stepping</source>
         <translation>Défilement</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="168"/>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="169"/>
+        <location line="+13"/>
+        <location line="+1"/>
         <source>Up command</source>
         <translation>Commande haut</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="178"/>
-        <location filename="../apps/sailfish/qml/pages/AddHostDialog.qml" line="179"/>
+        <location line="+9"/>
+        <location line="+1"/>
         <source>Down command</source>
         <translation>Commande bas</translation>
     </message>
@@ -110,7 +101,7 @@
 <context>
     <name>Albums</name>
     <message>
-        <location filename="../libkodimote/albums.cpp" line="203"/>
+        <location filename="../libkodimote/albums.cpp" line="+202"/>
         <source>Albums</source>
         <translation>Albums</translation>
     </message>
@@ -118,7 +109,7 @@
 <context>
     <name>Artists</name>
     <message>
-        <location filename="../libkodimote/artists.cpp" line="198"/>
+        <location filename="../libkodimote/artists.cpp" line="+198"/>
         <source>Artists</source>
         <translation>Artistes</translation>
     </message>
@@ -126,58 +117,58 @@
 <context>
     <name>AudioLibrary</name>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="37"/>
+        <location filename="../libkodimote/audiolibrary.cpp" line="+37"/>
         <source>Artists</source>
         <translation>Artistes</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="42"/>
+        <location line="+5"/>
         <source>Albums</source>
         <translation>Albums</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="47"/>
+        <location line="+5"/>
         <source>Titles</source>
         <translation>Morceaux</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="52"/>
+        <location line="+5"/>
         <source>Genres</source>
-        <translation type="unfinished"></translation>
+        <translation>Genres</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="57"/>
+        <location line="+5"/>
         <source>Recently added</source>
         <translation>Ajoutés récemment </translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="62"/>
+        <location line="+5"/>
         <source>Recently played</source>
         <translation>Récemment lus</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="67"/>
+        <location line="+5"/>
         <source>Playlists</source>
-        <translation type="unfinished"></translation>
+        <translation>Listes de lecture</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="72"/>
-        <location filename="../libkodimote/audiolibrary.cpp" line="101"/>
+        <location line="+5"/>
+        <location line="+29"/>
         <source>Music Add-ons</source>
-        <translation type="unfinished"></translation>
+        <translation>Extensions musicales</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="77"/>
+        <location line="-24"/>
         <source>Files</source>
-        <translation type="unfinished">Fichiers</translation>
+        <translation>Fichiers</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="99"/>
+        <location line="+22"/>
         <source>Audio playlists</source>
-        <translation type="unfinished"></translation>
+        <translation>Listes de lecture audio</translation>
     </message>
     <message>
-        <location filename="../libkodimote/audiolibrary.cpp" line="122"/>
+        <location line="+23"/>
         <source>Audio Library</source>
         <translation>Bibliothèque musicale</translation>
     </message>
@@ -185,33 +176,12 @@
 <context>
     <name>AudioPlaylist</name>
     <message>
-        <location filename="../apps/generic/qml/AudioPlaylist.qml" line="64"/>
-        <location filename="../libkodimote/audioplaylist.cpp" line="153"/>
+        <location filename="../libkodimote/audioplaylist.cpp" line="+153"/>
         <source>Now Playing</source>
         <translation>Lecture en cours</translation>
     </message>
     <message>
-        <location filename="../apps/generic/qml/AudioPlaylist.qml" line="64"/>
-        <source>Playlist</source>
-        <translation>Liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/AudioPlaylist.qml" line="204"/>
-        <source>Play</source>
-        <translation>Lire</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/AudioPlaylist.qml" line="205"/>
-        <source>Remove from playlist</source>
-        <translation>Supprimer de la liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/AudioPlaylist.qml" line="206"/>
-        <source>Clear playlist</source>
-        <translation>Effacer la liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../libkodimote/audioplaylist.cpp" line="153"/>
+        <location line="+0"/>
         <source>Music</source>
         <translation>Musique</translation>
     </message>
@@ -219,471 +189,195 @@
 <context>
     <name>AuthenticationDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="34"/>
+        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="+34"/>
         <source>Authenticate</source>
         <translation>Se connecter</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="49"/>
-        <location filename="../apps/generic/ui/authenticationdialog.cpp" line="47"/>
+        <location line="+15"/>
         <source>Kodi on %1 requires authentication:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodi sur %1 demande une identification :</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="58"/>
-        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="59"/>
+        <location line="+9"/>
+        <location line="+1"/>
         <source>Username</source>
         <translation>Identifiant</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="69"/>
-        <location filename="../apps/sailfish/qml/pages/AuthenticationDialog.qml" line="70"/>
+        <location line="+11"/>
+        <location line="+1"/>
         <source>Password</source>
         <translation>Mot de passe</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/authenticationdialog.cpp" line="35"/>
-        <source>Authentication</source>
-        <translation>Connexion</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/authenticationdialog.cpp" line="53"/>
-        <source>Username:</source>
-        <translation>Identifiant :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/authenticationdialog.cpp" line="59"/>
-        <source>Password:</source>
-        <translation>Mot de passe :</translation>
-    </message>
-</context>
-<context>
-    <name>AuthenticationSheet</name>
-    <message>
-        <location filename="../apps/harmattan/qml/AuthenticationSheet.qml" line="27"/>
-        <source>OK</source>
-        <translation>Valider</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/AuthenticationSheet.qml" line="28"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/AuthenticationSheet.qml" line="39"/>
-        <source>XBMC on %1 requires authentication:</source>
-        <translation>XBMC sur 1% a besoin d&apos;une authentification :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/AuthenticationSheet.qml" line="43"/>
-        <source>Username:</source>
-        <translation>Identifiant :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/AuthenticationSheet.qml" line="53"/>
-        <source>Password:</source>
-        <translation>Mot de passe :</translation>
-    </message>
-</context>
-<context>
-    <name>Browser</name>
-    <message>
-        <location filename="../apps/plasmoid/qml/Browser.qml" line="108"/>
-        <source>Update library</source>
-        <translation>Actualiser la bibliothèque</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/Browser.qml" line="113"/>
-        <source>Clean library</source>
-        <translation>Effacer la bibliothèque</translation>
     </message>
 </context>
 <context>
     <name>BrowserPage</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="84"/>
-        <location filename="../apps/ubuntu/qml/BrowserPage.qml" line="573"/>
+        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="+84"/>
         <source>Home</source>
         <translation>Accueil</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="92"/>
+        <location line="+8"/>
         <source>Sort (asc)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tri croissant</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="92"/>
+        <location line="+0"/>
         <source>Sort (desc)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tri décroissant</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="101"/>
+        <location line="+9"/>
         <source>Search</source>
-        <translation type="unfinished"></translation>
+        <translation>Rechercher</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="262"/>
+        <location line="+161"/>
         <source>Play</source>
-        <translation type="unfinished">Lire</translation>
+        <translation>Lire</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/BrowserPage.qml" line="266"/>
+        <location line="+4"/>
         <source>Add to playlist</source>
-        <translation type="unfinished">Ajouter à la liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/BrowserPage.qml" line="583"/>
-        <source>Hide watched</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/BrowserPage.qml" line="592"/>
-        <source>Sorting</source>
-        <translation>Tri</translation>
+        <translation>Ajouter à la liste de lecture</translation>
     </message>
 </context>
 <context>
     <name>ChannelGroups</name>
     <message>
-        <location filename="../libkodimote/channelgroups.cpp" line="37"/>
+        <location filename="../libkodimote/channelgroups.cpp" line="+37"/>
         <source>TV Channels</source>
         <translation>Chaînes de télévision</translation>
     </message>
     <message>
-        <location filename="../libkodimote/channelgroups.cpp" line="39"/>
+        <location line="+2"/>
         <source>Radio Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>Stations de radio</translation>
     </message>
 </context>
 <context>
     <name>Channels</name>
     <message>
-        <location filename="../libkodimote/channels.cpp" line="41"/>
+        <location filename="../libkodimote/channels.cpp" line="+41"/>
         <source>TV Channels</source>
         <translation>Chaînes de télévision</translation>
     </message>
     <message>
-        <location filename="../libkodimote/channels.cpp" line="43"/>
+        <location line="+2"/>
         <source>Radio Channels</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>ConnectDialog</name>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="41"/>
-        <source>Connect to Kodi</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="52"/>
-        <source>Searching for Kodi hosts.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="53"/>
-        <source>Please enable the following options in the Services settings of Kodi:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="54"/>
-        <source>Allow control of Kodi via HTTP</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="55"/>
-        <source>Allow programs on other systems to control Kodi</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="56"/>
-        <source>Announce these services to other systems via Zeroconf</source>
-        <translation>Annoncer ces services sur d&apos;autres systèmes via Zeroconf</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="57"/>
-        <source>If you don&apos;t use Zeroconf, add a host manually.</source>
-        <translation>Si vous n’utilisez pas Zeroconf, ajoutez un hôte manuellement.</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="76"/>
-        <source>Host:</source>
-        <translation>Hôte :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="81"/>
-        <source>HTTP Port:</source>
-        <translation>Port HTTP :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="88"/>
-        <source>MAC Address (optional):</source>
-        <translation>Adresse MAC (facultative) :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="112"/>
-        <source>Connect</source>
-        <translation>Se connecter</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="115"/>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="167"/>
-        <source>Add Host</source>
-        <translation>Ajouter un hôte</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="118"/>
-        <source>Remove Host</source>
-        <translation>Supprimer un hôte</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/connectdialog.cpp" line="160"/>
-        <source>Back</source>
-        <translation>Retour</translation>
+        <translation>Stations de radio</translation>
     </message>
 </context>
 <context>
     <name>ConnectionDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="47"/>
+        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="+47"/>
         <source>Add</source>
         <translation>Ajouter</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="66"/>
+        <location line="+19"/>
         <source>Connect</source>
         <translation>Se connecter</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="67"/>
+        <location line="+1"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="94"/>
+        <location line="+27"/>
         <source>Searching for Kodi hosts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Recherche des appareils Kodi.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="95"/>
+        <location line="+1"/>
         <source>Please enable the following options in the Services settings of Kodi:</source>
-        <translation type="unfinished"></translation>
+        <translation>Activez les options suivantes dans les paramètres Services de Kodi :</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="97"/>
+        <location line="+2"/>
         <source>Allow control of Kodi via HTTP</source>
-        <translation type="unfinished"></translation>
+        <translation>Autoriser le contrôle de Kodi via HTTP</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="97"/>
+        <location line="+0"/>
         <source>Allow programs on other systems to control Kodi</source>
-        <translation type="unfinished"></translation>
+        <translation>Autoriser le contrôle de Kodi par des programmes sur d&apos;autres systèmes</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="99"/>
+        <location line="+2"/>
         <source>Announce these services to other systems via Zeroconf</source>
         <translation>Annoncer ces services à d&apos;autres systèmes via Zeroconf</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="100"/>
+        <location line="+1"/>
         <source>If you don&apos;t use Zeroconf, add a host manually.</source>
         <translation>Si vous n&apos;utilisez pas Zeroconf, ajoutez un hôte manuellement.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="108"/>
+        <location line="+8"/>
         <source>Add host</source>
         <translation>Ajouter un hôte</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="149"/>
+        <location line="+41"/>
         <source>Edit</source>
         <translation>Modifier</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="155"/>
+        <location line="+6"/>
         <source>Save</source>
         <translation>Enregistrer</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="160"/>
+        <location line="+5"/>
         <source>Remove</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="162"/>
+        <location line="+2"/>
         <source>Removing %1</source>
         <translation>Suppression de %1</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ConnectionDialog.qml" line="168"/>
+        <location line="+6"/>
         <source>Wake up</source>
         <translation>Réveiller</translation>
     </message>
 </context>
 <context>
-    <name>ConnectionSheet</name>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="29"/>
-        <source>Connect</source>
-        <translation>connecter</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="30"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="81"/>
-        <source>Searching for XBMC hosts.</source>
-        <translation>Recherche d’hôtes XBMC.</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="82"/>
-        <source>Please enable the following options in the Services settings of XBMC:</source>
-        <translation>Veuillez activer les options suivantes dans les paramètres de service de XBMC :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="83"/>
-        <source>Allow control of XBMC via HTTP</source>
-        <translation>Autoriser le contrôle de XBMC par HTTP</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="84"/>
-        <source>Allow programs on other systems to control XBMC</source>
-        <translation>Autoriser les programmes d&apos;autres systèmes à contrôler XBMC</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="85"/>
-        <source>Announce these services to other systems via Zeroconf</source>
-        <translation>Annoncer ces services à d&apos;autres systèmes via Zeroconf</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="86"/>
-        <source>If you don&apos;t use Zeroconf, add a host manually.</source>
-        <translation>Si vous n&apos;utilisez pas Zeroconf, ajoutez un hôte manuellement.</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="128"/>
-        <source>XBMC on %1</source>
-        <translation>XBMC sur 1%</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="142"/>
-        <source>Waking up %1...</source>
-        <translation>Réveil de %1...</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="159"/>
-        <source>Remove Host</source>
-        <translation>Supprimer l&apos;hôte</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="166"/>
-        <source>Add Host</source>
-        <translation>Ajouter un hôte</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="179"/>
-        <source>Host:</source>
-        <translation>Hôte :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="192"/>
-        <source>HTTP Port:</source>
-        <translation>Port HTTP : </translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="206"/>
-        <source>MAC Address for WakeOnLan (optional):</source>
-        <translation>Adresse MAC pour WakeOnLan (facultative) :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ConnectionSheet.qml" line="217"/>
-        <source>Back</source>
-        <translation>Retour</translation>
-    </message>
-</context>
-<context>
     <name>ControlsMenuItem</name>
     <message>
-        <location filename="../apps/sailfish/qml/components/ControlsMenuItem.qml" line="28"/>
+        <location filename="../apps/sailfish/qml/components/ControlsMenuItem.qml" line="+28"/>
         <source>Hide controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Masquer les commandes</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ControlsMenuItem.qml" line="28"/>
+        <location line="+0"/>
         <source>Show controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Afficher les commandes</translation>
     </message>
 </context>
 <context>
     <name>CoverPage</name>
     <message>
-        <location filename="../apps/sailfish/qml/cover/CoverPage.qml" line="215"/>
+        <location filename="../apps/sailfish/qml/cover/CoverPage.qml" line="+199"/>
         <source>Kodi on</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodi sur</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/cover/CoverPage.qml" line="232"/>
-        <source>Kodimote</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/cover/CoverPage.qml" line="232"/>
+        <location line="+17"/>
         <source>Disconnected</source>
         <translation>Déconnecté</translation>
     </message>
 </context>
 <context>
-    <name>DatePicker</name>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/DatePicker.qml" line="26"/>
-        <source>Date</source>
-        <translation>Date</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/DatePicker.qml" line="73"/>
-        <source>Day</source>
-        <translation>Jour</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/DatePicker.qml" line="89"/>
-        <source>Month</source>
-        <translation>Mois</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/DatePicker.qml" line="114"/>
-        <source>Year</source>
-        <translation>Année</translation>
-    </message>
-</context>
-<context>
-    <name>DownloadDialog</name>
-    <message>
-        <location filename="../apps/harmattan/qml/DownloadDialog.qml" line="35"/>
-        <source>Start download?</source>
-        <translation>Commencer le téléchargement ?</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/DownloadDialog.qml" line="49"/>
-        <source>Start downloading %1?</source>
-        <translation>Commencer à télécharger %1 ?</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/DownloadDialog.qml" line="58"/>
-        <source>Yes</source>
-        <translation>Oui</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/DownloadDialog.qml" line="63"/>
-        <source>No</source>
-        <translation>Non</translation>
-    </message>
-</context>
-<context>
     <name>Episodes</name>
     <message>
-        <location filename="../libkodimote/episodes.cpp" line="211"/>
+        <location filename="../libkodimote/episodes.cpp" line="+211"/>
         <source>Episodes</source>
         <translation>Épisodes</translation>
     </message>
@@ -691,748 +385,362 @@
 <context>
     <name>Genres</name>
     <message>
-        <location filename="../libkodimote/genres.cpp" line="99"/>
+        <location filename="../libkodimote/genres.cpp" line="+99"/>
         <source>Genres</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>HomeMenu</name>
-    <message>
-        <location filename="../apps/generic/qml/HomeMenu.qml" line="56"/>
-        <source>Music</source>
-        <translation>Musique</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/HomeMenu.qml" line="57"/>
-        <source>Videos</source>
-        <translation>Vidéos</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/HomeMenu.qml" line="58"/>
-        <source>Pictures</source>
-        <translation>Images</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/HomeMenu.qml" line="196"/>
-        <source>Files</source>
-        <translation>Fichiers</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/HomeMenu.qml" line="197"/>
-        <source>Library</source>
-        <translation>Bibliothèque</translation>
-    </message>
-</context>
-<context>
-    <name>HostList</name>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="109"/>
-        <source>Add</source>
-        <translation>Ajouter</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="116"/>
-        <source>Remove</source>
-        <translation>Supprimer</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="126"/>
-        <source>Connect</source>
-        <translation>Connecter</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="148"/>
-        <source>Host:</source>
-        <translation>Hôte :</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="156"/>
-        <source>Port:</source>
-        <translation>Port :</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="165"/>
-        <source>MAC Address for WakeOnLan (optional):</source>
-        <translation>Adresse MAC pour WakeOnLan (facultative) :</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="181"/>
-        <source>OK</source>
-        <translation>Valider</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/HostList.qml" line="195"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
+        <translation>Genres</translation>
     </message>
 </context>
 <context>
     <name>ItemDetails</name>
     <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="113"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="64"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="76"/>
-        <source>Rating:</source>
-        <translation>Note :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="119"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="83"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="94"/>
-        <source>Season:</source>
-        <translation>Saison :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="125"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="89"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="100"/>
-        <source>Episode:</source>
-        <translation>Épisode :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="131"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="95"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="106"/>
-        <source>First aired:</source>
-        <translation>Première diffusion :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="137"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="101"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="112"/>
-        <source>Genre:</source>
-        <translation>Genre :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="143"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="107"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="118"/>
-        <source>Year:</source>
-        <translation>Année :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="149"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="113"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="124"/>
-        <source>Director:</source>
-        <translation>Réalisateur / réalisatrice :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="155"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="119"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="130"/>
-        <source>Tagline:</source>
-        <translation>Accroche :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="161"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="125"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="136"/>
-        <source>MPAA:</source>
-        <translation>MPAA :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="167"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="131"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="142"/>
-        <source>Instrument:</source>
-        <translation>Instrument :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="173"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="137"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="148"/>
-        <source>Style:</source>
-        <translation>Style :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="179"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="143"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="154"/>
-        <source>Mood:</source>
-        <translation>Humeur :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="185"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="149"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="160"/>
-        <source>Born:</source>
-        <translation>Né en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="191"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="155"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="166"/>
-        <source>Formed:</source>
-        <translation>Composé en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="197"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="161"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="172"/>
-        <source>Died:</source>
-        <translation>Mort en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="203"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="167"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="178"/>
-        <source>Disbanded:</source>
-        <translation>Séparé en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="209"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="173"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="184"/>
-        <source>Duration:</source>
-        <translation>Durée :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="215"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="179"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="190"/>
-        <source>Comment:</source>
-        <translation>Commentaire :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="221"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="185"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="196"/>
-        <source>Playcount:</source>
-        <translation>Nombre d’écoutes :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/ItemDetails.qml" line="227"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="191"/>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="202"/>
-        <source>Cast:</source>
-        <translation>Acteurs :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="249"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="273"/>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="50"/>
+        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="+50"/>
         <source>Play</source>
         <translation>Lire</translation>
     </message>
     <message>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="253"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="277"/>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="46"/>
+        <location line="-4"/>
         <source>Add to playlist</source>
         <translation>Ajouter à la liste de lecture</translation>
     </message>
     <message>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="257"/>
-        <location filename="../apps/harmattan/qml/ItemDetails.qml" line="281"/>
-        <source>Download</source>
-        <translation>Télécharger</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/ItemDetails.qml" line="88"/>
-        <source>Title:</source>
-        <translation>Titre :</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="85"/>
+        <location line="+39"/>
         <source>Rating</source>
-        <translation type="unfinished"></translation>
+        <translation>Note</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="113"/>
+        <location line="+28"/>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titre</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="119"/>
+        <location line="+6"/>
         <source>Season</source>
-        <translation type="unfinished"></translation>
+        <translation>Saison</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="125"/>
+        <location line="+6"/>
         <source>Episode</source>
-        <translation type="unfinished"></translation>
+        <translation>Épisode</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="130"/>
+        <location line="+5"/>
         <source>First aired</source>
-        <translation type="unfinished"></translation>
+        <translation>Première diffusion</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="135"/>
+        <location line="+5"/>
         <source>Genre</source>
-        <translation type="unfinished"></translation>
+        <translation>Genre</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="140"/>
+        <location line="+5"/>
         <source>Year</source>
-        <translation type="unfinished">Année</translation>
+        <translation>Année</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="145"/>
+        <location line="+5"/>
         <source>Director</source>
-        <translation type="unfinished"></translation>
+        <translation>Réalisation</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="150"/>
+        <location line="+5"/>
         <source>Tagline</source>
-        <translation type="unfinished"></translation>
+        <translation>Accroche</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="155"/>
+        <location line="+5"/>
         <source>MPAA</source>
-        <translation type="unfinished"></translation>
+        <translation>Classification</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="160"/>
+        <location line="+5"/>
         <source>Instrument</source>
-        <translation type="unfinished"></translation>
+        <translation>Instrument</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="165"/>
+        <location line="+5"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Style</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="170"/>
+        <location line="+5"/>
         <source>Mood</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambiance</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="175"/>
+        <location line="+5"/>
         <source>Born</source>
-        <translation type="unfinished"></translation>
+        <translation>Naissance</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="180"/>
+        <location line="+5"/>
         <source>Formed</source>
-        <translation type="unfinished"></translation>
+        <translation>Formation</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="185"/>
+        <location line="+5"/>
         <source>Died</source>
-        <translation type="unfinished"></translation>
+        <translation>Décès</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="190"/>
+        <location line="+5"/>
         <source>Disbanded</source>
-        <translation type="unfinished"></translation>
+        <translation>Séparation</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="195"/>
+        <location line="+5"/>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Durée</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="200"/>
+        <location line="+5"/>
         <source>Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Commentaire</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="206"/>
+        <location line="+6"/>
         <source>Playcount</source>
-        <translation type="unfinished"></translation>
+        <translation>Nombre de lectures</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/ItemDetails.qml" line="211"/>
+        <location line="+5"/>
         <source>Cast</source>
-        <translation type="unfinished"></translation>
+        <translation>Distribution</translation>
     </message>
 </context>
 <context>
     <name>Keypad</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="92"/>
+        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="+121"/>
         <source>Pictures Mode (off)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mode photos (désactivé)</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="93"/>
+        <location line="+1"/>
         <source>Pictures Mode (on)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mode photos (activé)</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="113"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="29"/>
+        <location line="+20"/>
         <source>Keypad</source>
         <translation>Clavier</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="147"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="584"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="70"/>
+        <location line="+34"/>
+        <location line="+447"/>
         <source>To move left or right, swipe horizontally anywhere on the pad.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pour aller à gauche ou à droite, glissez horizontalement sur le pavé.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="149"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="586"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="72"/>
+        <location line="-445"/>
+        <location line="+447"/>
         <source>To move up or down, swipe vertically.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pour monter ou descendre, glissez verticalement.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="153"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="590"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="76"/>
+        <location line="-443"/>
+        <location line="+447"/>
         <source>To scroll through lists keep holding after swiping.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pour faire défiler une liste, gardez le doigt posé après avoir glissé.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="155"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="592"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="78"/>
+        <location line="-445"/>
+        <location line="+447"/>
         <source>You&apos;ve scrolled 1 time, keep holding to scroll another 9 times.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous avez défilé 1 fois, gardez le doigt posé pour défiler encore 9 fois.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="157"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="594"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="80"/>
+        <location line="-445"/>
+        <location line="+447"/>
         <source>You&apos;ve scrolled %1 times, keep holding to scroll another %2 times.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous avez défilé %1 fois, gardez le doigt posé pour défiler encore %2 fois.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="162"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="599"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="83"/>
+        <location line="-442"/>
+        <location line="+447"/>
         <source>To select an item, tap anywhere on the pad.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pour sélectionner un élément, touchez le pavé.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="164"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="601"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="85"/>
+        <location line="-445"/>
+        <location line="+447"/>
         <source>Pro tip: The color buttons at the bottom simulate an infrared remote.</source>
-        <translation type="unfinished"></translation>
+        <translation>Astuce : les boutons de couleur en bas simulent une télécommande infrarouge.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="166"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="603"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="87"/>
+        <location line="-445"/>
+        <location line="+447"/>
         <source>Tap the pad to finish the tutorial.</source>
-        <translation type="unfinished"></translation>
+        <translation>Touchez le pavé pour terminer le didacticiel.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="418"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="459"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="484"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="509"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="729"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="769"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="793"/>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="817"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="278"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="291"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="304"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="317"/>
+        <location line="-185"/>
+        <location line="+41"/>
+        <location line="+25"/>
+        <location line="+25"/>
+        <location line="+219"/>
+        <location line="+40"/>
+        <location line="+24"/>
+        <location line="+24"/>
         <source>Remote name: %1&lt;br&gt;Button name: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nom de la télécommande : %1&lt;br&gt;Nom du bouton : %2</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="541"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="233"/>
+        <location line="-275"/>
         <source>The further you move, the faster you scroll.</source>
-        <translation type="unfinished"></translation>
+        <translation>Plus vous éloignez le doigt, plus le défilement est rapide.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/Keypad.qml" line="543"/>
-        <location filename="../apps/ubuntu/qml/Keypad.qml" line="235"/>
+        <location line="+2"/>
         <source>You can map them to anything you want in Kodi&apos;s Lircmap.xml</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous pouvez les associer à l&apos;action de votre choix dans le fichier Lircmap.xml de Kodi</translation>
     </message>
 </context>
 <context>
     <name>Kodi</name>
     <message>
-        <location filename="../libkodimote/kodi.cpp" line="258"/>
+        <location filename="../libkodimote/kodi.cpp" line="+258"/>
         <source>Finished downloading %1</source>
-        <translation type="unfinished">Téléchargement de 1% terminé</translation>
+        <translation>Téléchargement de %1 terminé</translation>
     </message>
     <message>
-        <location filename="../libkodimote/kodi.cpp" line="260"/>
-        <source>Error downloading %1</source>
-        <translation type="unfinished">Erreur lors du téléchargement de %1</translation>
-    </message>
-</context>
-<context>
-    <name>KodiConnection::KodiConnectionPrivate</name>
-    <message>
-        <location filename="../libkodimote/kodiconnection.cpp" line="230"/>
-        <source>Connecting to %1...</source>
-        <translation type="unfinished">Connexion à %1...</translation>
-    </message>
-    <message>
-        <location filename="../libkodimote/kodiconnection.cpp" line="295"/>
-        <source>This version of Kodimote is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use Kodimote.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../libkodimote/kodiconnection.cpp" line="311"/>
-        <source>The connection has been disconnected</source>
-        <translation type="unfinished">La connexion à été perdue</translation>
-    </message>
-    <message>
-        <location filename="../libkodimote/kodiconnection.cpp" line="322"/>
-        <location filename="../libkodimote/kodiconnection.cpp" line="389"/>
-        <source>Connection failed: %1</source>
-        <translation type="unfinished">La connexion à 1% a échoué</translation>
-    </message>
-    <message>
-        <location filename="../libkodimote/kodiconnection.cpp" line="546"/>
-        <source>Connection to %1 timed out...</source>
-        <translation type="unfinished">La connexion à %1 a expiré...</translation>
-    </message>
-</context>
-<context>
-    <name>KodiPage</name>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="36"/>
-        <source>Change connection...</source>
-        <translation type="unfinished">Modifier la connexion...</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="43"/>
-        <source>Settings</source>
-        <translation type="unfinished">Paramètres</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="50"/>
-        <source>About</source>
-        <translation type="unfinished">À propos</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="58"/>
-        <source>Kodi on %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="173"/>
-        <source>Change user</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="176"/>
-        <source>Quit</source>
-        <translation type="unfinished">Quitter</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="179"/>
-        <source>Shutdown</source>
-        <translation type="unfinished">Éteindre</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="182"/>
-        <source>Reboot</source>
-        <translation type="unfinished">Redémarrer</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="185"/>
-        <source>Suspend</source>
-        <translation type="unfinished">Suspendre</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="188"/>
-        <source>Hibernate</source>
-        <translation type="unfinished">Mettre en veille</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/KodiPage.qml" line="24"/>
-        <source>Media</source>
-        <translation type="unfinished">Média</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/KodiPage.qml" line="33"/>
-        <source>Now Playing</source>
-        <translation type="unfinished">Lecture en cours</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/KodiPage.qml" line="42"/>
-        <source>Keypad</source>
-        <translation type="unfinished">Clavier</translation>
-    </message>
-</context>
-<context>
-    <name>LibraryView</name>
-    <message>
-        <location filename="../apps/generic/qml/LibraryView.qml" line="219"/>
-        <source>Play</source>
-        <translation>Lire</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/LibraryView.qml" line="220"/>
-        <source>Add to playlist</source>
-        <translation>Ajouter à la liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/LibraryView.qml" line="221"/>
-        <source>Rescan library</source>
-        <translation>Actualiser la bibliothèque</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/LibraryView.qml" line="222"/>
-        <source>Details</source>
-        <translation>Détails</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/LibraryView.qml" line="223"/>
-        <source>Download</source>
-        <translation>Télécharger</translation>
-    </message>
-</context>
-<context>
-    <name>MainPage</name>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="49"/>
-        <source>XBMC on %1</source>
-        <translation>XBMC sur 1%</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="91"/>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="306"/>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="70"/>
-        <source>Music</source>
-        <translation>Musique</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="94"/>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="309"/>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="73"/>
-        <source>Videos</source>
-        <translation>Vidéos</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="97"/>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="312"/>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="76"/>
-        <source>Pictures</source>
-        <translation>Images</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="100"/>
-        <source>TV Channels</source>
-        <translation>chaînes de télévision</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="193"/>
-        <source>Library</source>
-        <translation>Bibliothèque</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="195"/>
-        <source>Files</source>
-        <translation>Fichiers</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="267"/>
-        <source>Show files</source>
-        <translation>Afficher les fichiers</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="280"/>
-        <source>Show library</source>
-        <translation>Afficher la bibliothèque</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="293"/>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="215"/>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="268"/>
-        <source>Rescan library</source>
-        <translation>Actualiser la bibliothèque</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/MainPage.qml" line="309"/>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="223"/>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="269"/>
-        <source>Clean library</source>
-        <translation>Nettoyer la bibliothèque</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="111"/>
-        <source>Browse %1</source>
-        <translation>Parcourir %1</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="315"/>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="79"/>
-        <source>Live TV</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="308"/>
-        <source>About</source>
-        <translation>À propos</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="31"/>
-        <source>Media Browser</source>
-        <translation>Navigateur multimédia</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/MainPage.qml" line="300"/>
-        <source>Options</source>
-        <translation>Options</translation>
-    </message>
-</context>
-<context>
-    <name>MainWindow</name>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="84"/>
-        <source>Connect...</source>
-        <translation>Connexion...</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="85"/>
-        <source>Settings</source>
-        <translation>Paramètres</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="91"/>
-        <source>About</source>
-        <translation>À propos</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="219"/>
-        <source>Incoming call</source>
-        <translation>Appel entrant</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="270"/>
-        <source>Download started: %1</source>
-        <translation>Téléchargement commencé : %1</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="283"/>
-        <source>Download finished: %1</source>
-        <translation>Téléchargement terminé : %1</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/mainwindow.cpp" line="285"/>
+        <location line="+2"/>
         <source>Error downloading %1</source>
         <translation>Erreur lors du téléchargement de %1</translation>
     </message>
 </context>
 <context>
+    <name>KodiConnection::KodiConnectionPrivate</name>
+    <message>
+        <location filename="../libkodimote/kodiconnection.cpp" line="+235"/>
+        <source>Connecting to %1...</source>
+        <translation>Connexion à %1...</translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <source>This version of YatSail is designed to work with XBMC Frodo (v12) or above (XBMC Gotham (v13), Kodi Helix (v14)). It seems you have connected to an older version of XBMC. Please upgrade XBMC to Kodi in order to use YatSail.</source>
+        <translation>Cette version de YatSail est conçue pour XBMC Frodo (v12) ou plus récent (XBMC Gotham (v13), Kodi Helix (v14)). Vous êtes apparemment connecté à une version plus ancienne de XBMC. Passez à Kodi pour utiliser YatSail.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The connection has been disconnected</source>
+        <translation>La connexion a été perdue</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <location line="+67"/>
+        <source>Connection failed: %1</source>
+        <translation>La connexion a échoué : %1</translation>
+    </message>
+    <message>
+        <location line="+157"/>
+        <source>Connection to %1 timed out...</source>
+        <translation>La connexion à %1 a expiré...</translation>
+    </message>
+</context>
+<context>
+    <name>KodiPage</name>
+    <message>
+        <location filename="../apps/sailfish/qml/pages/KodiPage.qml" line="+36"/>
+        <source>Change connection...</source>
+        <translation>Modifier la connexion...</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Settings</source>
+        <translation>Paramètres</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>About</source>
+        <translation>À propos</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Kodi on %1</source>
+        <translation>Kodi sur %1</translation>
+    </message>
+    <message>
+        <location line="+99"/>
+        <source>Change user</source>
+        <translation>Changer d&apos;utilisateur</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Quit</source>
+        <translation>Quitter</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Shutdown</source>
+        <translation>Éteindre</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Reboot</source>
+        <translation>Redémarrer</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suspend</source>
+        <translation>Mettre en veille</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Hibernate</source>
+        <translation>Mettre en veille prolongée</translation>
+    </message>
+</context>
+<context>
+    <name>MainPage</name>
+    <message>
+        <location filename="../apps/sailfish/qml/pages/MainPage.qml" line="+290"/>
+        <source>Music</source>
+        <translation>Musique</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Videos</source>
+        <translation>Vidéos</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Pictures</source>
+        <translation>Images</translation>
+    </message>
+    <message>
+        <location line="-97"/>
+        <source>Rescan library</source>
+        <translation>Actualiser la bibliothèque</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Clean library</source>
+        <translation>Nettoyer la bibliothèque</translation>
+    </message>
+    <message>
+        <location line="-96"/>
+        <source>Browse %1</source>
+        <translation>Parcourir %1</translation>
+    </message>
+    <message>
+        <location line="+188"/>
+        <source>Live TV</source>
+        <translation>TV en direct</translation>
+    </message>
+</context>
+<context>
     <name>MediaSelectionDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/MediaSelectionDialog.qml" line="38"/>
+        <location filename="../apps/sailfish/qml/pages/MediaSelectionDialog.qml" line="+38"/>
         <source>None</source>
         <translation>Aucun</translation>
     </message>
 </context>
 <context>
-    <name>MeeGoHelper</name>
-    <message>
-        <location filename="../apps/harmattan/meegohelper.cpp" line="192"/>
-        <source>Incoming call</source>
-        <translation>Appel entrant</translation>
-    </message>
-</context>
-<context>
     <name>Movies</name>
     <message>
-        <location filename="../libkodimote/movies.cpp" line="220"/>
+        <location filename="../libkodimote/movies.cpp" line="+225"/>
         <source>Movies</source>
         <translation>Films</translation>
     </message>
@@ -1440,612 +748,319 @@
 <context>
     <name>MprisApplication</name>
     <message>
-        <location filename="../libkodimote/mpris2/mprisapplication.cpp" line="63"/>
+        <location filename="../libkodimote/mpris2/mprisapplication.cpp" line="+63"/>
         <source>Kodi on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodi sur %1</translation>
     </message>
 </context>
 <context>
     <name>MusicVideos</name>
     <message>
-        <location filename="../libkodimote/musicvideos.cpp" line="175"/>
+        <location filename="../libkodimote/musicvideos.cpp" line="+175"/>
         <source>Music Videos</source>
-        <translation>Clip vidéos</translation>
-    </message>
-</context>
-<context>
-    <name>NfcHandler</name>
-    <message>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="110"/>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="119"/>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="136"/>
-        <source>NFC tag is not compatible with Kodimote. In order to use it with Kodimote you need to write connection information to it.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="117"/>
-        <source>NFC tag is outdated. In order to use it with Kodimote you need to update it by rewriting connection information to it.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="152"/>
-        <source>Tag written successfully. NOTE: This tag does not offer enough space to write all informations. Wake on LAN will not work with this tag.</source>
-        <translation>Étiquette écrite avec succès. NOTE : Cette étiquette n&apos;offre pas assez de place pour écrire toutes les informations. WakeOnLan ne fonctionnera pas avec cette étiquette.</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="154"/>
-        <source>Tag written successfully.</source>
-        <translation>Étiquette écrite avec succès.</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/nfchandler.cpp" line="164"/>
-        <source>Error writing NFC tag.</source>
-        <translation>Erreur lors de l&apos;écriture de l&apos;étiquette NFC.</translation>
+        <translation>Clips vidéo</translation>
     </message>
 </context>
 <context>
     <name>NoConnection</name>
     <message>
-        <location filename="../apps/sailfish/qml/components/NoConnection.qml" line="68"/>
+        <location filename="../apps/sailfish/qml/components/NoConnection.qml" line="+68"/>
         <source>Please enable the following options in the Services settings of Kodi:</source>
-        <translation type="unfinished"></translation>
+        <translation>Activez les options suivantes dans les paramètres Services de Kodi :</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NoConnection.qml" line="69"/>
+        <location line="+1"/>
         <source>Allow control of Kodi via HTTP</source>
-        <translation type="unfinished"></translation>
+        <translation>Autoriser le contrôle de Kodi via HTTP</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NoConnection.qml" line="70"/>
+        <location line="+1"/>
         <source>Allow programs on other systems to control Kodi</source>
-        <translation type="unfinished"></translation>
+        <translation>Autoriser le contrôle de Kodi par des programmes sur d&apos;autres systèmes</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NoConnection.qml" line="76"/>
+        <location line="+6"/>
         <source>Connect</source>
         <translation>Connecter</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NoConnection.qml" line="82"/>
+        <location line="+6"/>
         <source>Wake host</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>NoConnectionPage</name>
-    <message>
-        <location filename="../apps/harmattan/qml/NoConnectionPage.qml" line="47"/>
-        <source>Connect...</source>
-        <translation>Connecter...</translation>
-    </message>
-</context>
-<context>
-    <name>NowPlaying</name>
-    <message>
-        <location filename="../apps/plasmoid/qml/NowPlaying.qml" line="78"/>
-        <source>Year:</source>
-        <translation>Année :</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/NowPlaying.qml" line="85"/>
-        <source>Season:</source>
-        <translation>Saison :</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/NowPlaying.qml" line="85"/>
-        <source>Episode:</source>
-        <translation>Épisode :</translation>
-    </message>
-    <message>
-        <location filename="../apps/plasmoid/qml/NowPlaying.qml" line="85"/>
-        <source>Rating:</source>
-        <translation>Note :</translation>
+        <translation>Réveiller l&apos;appareil</translation>
     </message>
 </context>
 <context>
     <name>NowPlayingDetails</name>
     <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="98"/>
-        <source>Rating:</source>
-        <translation>Note :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="117"/>
-        <source>Season:</source>
-        <translation>Saison :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="123"/>
-        <source>Episode:</source>
-        <translation>Épisode :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="129"/>
-        <source>First aired:</source>
-        <translation>Première diffusion :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="135"/>
-        <source>Genre:</source>
-        <translation>Genre :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="141"/>
-        <source>Year:</source>
-        <translation>Année :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="147"/>
-        <source>Director:</source>
-        <translation>Réalisateur / réalisatrice :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="153"/>
-        <source>Tagline:</source>
-        <translation>Accroche :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="159"/>
-        <source>MPAA:</source>
-        <translation>MPAA :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="165"/>
-        <source>Instrument:</source>
-        <translation>Instrument :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="171"/>
-        <source>Style:</source>
-        <translation>Style :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="177"/>
-        <source>Mood:</source>
-        <translation>Humeur :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="183"/>
-        <source>Born:</source>
-        <translation>Né en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="189"/>
-        <source>Formed:</source>
-        <translation>Composé en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="195"/>
-        <source>Died:</source>
-        <translation>Mort en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="201"/>
-        <source>Disbanded:</source>
-        <translation>Séparé en :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="207"/>
-        <source>Duration:</source>
-        <translation>Durée :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="213"/>
-        <source>Comment:</source>
-        <translation>commentaire :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="219"/>
-        <source>Playcount:</source>
-        <translation>Nombre d’écoutes :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingDetails.qml" line="225"/>
-        <source>Cast:</source>
-        <translation>Distribution :</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="32"/>
+        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="+32"/>
         <source>First aired</source>
-        <translation type="unfinished"></translation>
+        <translation>Première diffusion</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="37"/>
+        <location line="+5"/>
         <source>Genre</source>
-        <translation type="unfinished"></translation>
+        <translation>Genre</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="42"/>
+        <location line="+5"/>
         <source>Year</source>
-        <translation type="unfinished">Année</translation>
+        <translation>Année</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="47"/>
+        <location line="+5"/>
         <source>Director</source>
-        <translation type="unfinished"></translation>
+        <translation>Réalisation</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="52"/>
+        <location line="+5"/>
         <source>Tagline</source>
-        <translation type="unfinished"></translation>
+        <translation>Accroche</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="57"/>
+        <location line="+5"/>
         <source>MPAA</source>
-        <translation type="unfinished"></translation>
+        <translation>Classification</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="62"/>
+        <location line="+5"/>
         <source>Instrument</source>
-        <translation type="unfinished"></translation>
+        <translation>Instrument</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="67"/>
+        <location line="+5"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Style</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="72"/>
+        <location line="+5"/>
         <source>Mood</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambiance</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="77"/>
+        <location line="+5"/>
         <source>Born</source>
-        <translation type="unfinished"></translation>
+        <translation>Naissance</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="82"/>
+        <location line="+5"/>
         <source>Formed</source>
-        <translation type="unfinished"></translation>
+        <translation>Formation</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="87"/>
+        <location line="+5"/>
         <source>Died</source>
-        <translation type="unfinished"></translation>
+        <translation>Décès</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="92"/>
+        <location line="+5"/>
         <source>Disbanded</source>
-        <translation type="unfinished"></translation>
+        <translation>Séparation</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="97"/>
+        <location line="+5"/>
         <source>Duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Durée</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="102"/>
+        <location line="+5"/>
         <source>Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Commentaire</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="107"/>
+        <location line="+5"/>
         <source>Playcount</source>
-        <translation type="unfinished"></translation>
+        <translation>Nombre de lectures</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/components/NowPlayingDetails.qml" line="112"/>
+        <location line="+5"/>
         <source>Cast</source>
-        <translation type="unfinished"></translation>
+        <translation>Distribution</translation>
+    </message>
+</context>
+<context>
+    <name>NowPlayingPad</name>
+    <message>
+        <location filename="../apps/sailfish/qml/components/NowPlayingPad.qml" line="+218"/>
+        <source>Nothing is playing</source>
+        <translation>Aucune lecture en cours</translation>
     </message>
 </context>
 <context>
     <name>NowPlayingPage</name>
     <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="77"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="475"/>
-        <source>Select audio track</source>
-        <translation>Choisir la piste audio</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="139"/>
-        <source>Off</source>
-        <translation>Désactivé</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="140"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="464"/>
-        <source>Select subtitle</source>
-        <translation>Choisir les sous-titres</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="298"/>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="196"/>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="348"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="243"/>
+        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="+249"/>
+        <location line="+152"/>
         <source>Season:</source>
         <translation>Saison :</translation>
     </message>
     <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="298"/>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="202"/>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="354"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="243"/>
+        <location line="-146"/>
+        <location line="+152"/>
         <source>Episode:</source>
         <translation>Épisode :</translation>
     </message>
     <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="304"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="243"/>
-        <source>Rating:</source>
-        <translation>Note :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="330"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="233"/>
-        <source>Year:</source>
-        <translation>Année :</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="371"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/NowPlayingPage.qml" line="372"/>
-        <source>OK</source>
-        <translation>Valider</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="404"/>
-        <source>Play</source>
-        <translation>Lire</translation>
-    </message>
-    <message>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="71"/>
+        <location line="-321"/>
+        <location line="+38"/>
         <source>Play YouTube URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Lire une adresse YouTube</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="86"/>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="31"/>
+        <location line="+15"/>
         <source>Now Playing</source>
         <translation>Lecture en cours</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="232"/>
-        <location filename="../apps/sailfish/qml/pages/NowPlayingPage.qml" line="383"/>
+        <location line="+146"/>
+        <location line="+151"/>
         <source>ends at </source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="70"/>
-        <source>No active playback. Please select some content from the media tab.</source>
-        <translation>Aucune lecture active. Veuillez sélectionner un contenu à partir de l&apos;onglet Média.</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="378"/>
-        <source>None</source>
-        <translation>Rien</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="411"/>
-        <source>Remove from playlist</source>
-        <translation>Supprimer de la liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="418"/>
-        <source>Clear playlist</source>
-        <translation>Effacer la liste de lecture</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="432"/>
-        <source>Repeat</source>
-        <translation>Répéter</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="450"/>
-        <source>Shuffle</source>
-        <translation>Aléatoire</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="459"/>
-        <source>Subtitles</source>
-        <translation>Sous-titres</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/NowPlayingPage.qml" line="470"/>
-        <source>Audio track</source>
-        <translation>Piste audio</translation>
-    </message>
-</context>
-<context>
-    <name>NowPlayingView</name>
-    <message>
-        <location filename="../apps/generic/qml/NowPlayingView.qml" line="218"/>
-        <source>Now playing:</source>
-        <translation>Lecture en cours :</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/qml/NowPlayingView.qml" line="228"/>
-        <source>Track:</source>
-        <translation>Piste :</translation>
+        <translation>fin à </translation>
     </message>
 </context>
 <context>
     <name>PlatformHelper</name>
     <message>
-        <location filename="../libkodimote/platformhelper.cpp" line="41"/>
+        <location filename="../libkodimote/platformhelper.cpp" line="+41"/>
         <source>Incoming call</source>
-        <translation type="unfinished">Appel entrant</translation>
+        <translation>Appel entrant</translation>
     </message>
 </context>
 <context>
     <name>PlaylistPage</name>
     <message>
-        <location filename="../apps/harmattan/qml/PlaylistPage.qml" line="157"/>
-        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="116"/>
+        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="+115"/>
         <source>Play</source>
         <translation>Lire</translation>
     </message>
     <message>
-        <location filename="../apps/harmattan/qml/PlaylistPage.qml" line="163"/>
-        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="122"/>
+        <location line="+6"/>
         <source>Remove from playlist</source>
         <translation>Supprimer de la liste de lecture</translation>
     </message>
     <message>
-        <location filename="../apps/harmattan/qml/PlaylistPage.qml" line="169"/>
-        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="63"/>
-        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="66"/>
+        <location line="-59"/>
+        <location line="+3"/>
         <source>Clear playlist</source>
         <translation>Effacer la liste de lecture</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="57"/>
+        <location line="-9"/>
         <source>Play YouTube URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Lire une adresse YouTube</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/PlaylistPage.qml" line="84"/>
+        <location line="+27"/>
         <source>Current Playlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Liste de lecture en cours</translation>
     </message>
 </context>
 <context>
-    <name>PopupDialog</name>
+    <name>PowerPage</name>
     <message>
-        <location filename="../apps/plasmoid/qml/PopupDialog.qml" line="61"/>
-        <source>Xbmc on %1</source>
-        <translation>XBMC sur %1</translation>
+        <location filename="../apps/sailfish/qml/pages/PowerPage.qml" line="+33"/>
+        <source>Kodi on %1</source>
+        <translation>Kodi sur %1</translation>
     </message>
     <message>
-        <location filename="../apps/plasmoid/qml/PopupDialog.qml" line="80"/>
-        <source>Connect to...</source>
-        <translation>Connecter à...</translation>
-    </message>
-</context>
-<context>
-    <name>PowerMenu</name>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="7"/>
-        <source>Power menu</source>
-        <translation>Menu système</translation>
+        <location line="+5"/>
+        <source>Quit</source>
+        <translation>Quitter</translation>
     </message>
     <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="16"/>
-        <source>Change user</source>
-        <translation type="unfinished"></translation>
+        <location line="+1"/>
+        <source>Suspend</source>
+        <translation>Mettre en veille</translation>
     </message>
     <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="27"/>
-        <source>Disconnect</source>
-        <translation>Déconnecter</translation>
+        <location line="+1"/>
+        <source>Hibernate</source>
+        <translation>Mettre en veille prolongée</translation>
     </message>
     <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="36"/>
-        <source>Quit Kodi</source>
-        <translation type="unfinished"></translation>
+        <location line="+1"/>
+        <source>Reboot</source>
+        <translation>Redémarrer</translation>
     </message>
     <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="45"/>
-        <source>Shutdown Kodi host</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="55"/>
-        <source>Reboot Kodi host</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="65"/>
-        <source>Suspend Kodi host</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="75"/>
-        <source>Hibernate Kodi host</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/PowerMenu.qml" line="85"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
+        <location line="+1"/>
+        <source>Shutdown</source>
+        <translation>Éteindre</translation>
     </message>
 </context>
 <context>
     <name>ProfileSelectionDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ProfileSelectionDialog.qml" line="61"/>
-        <location filename="../apps/ubuntu/qml/components/ProfileSelectionDialog.qml" line="10"/>
+        <location filename="../apps/sailfish/qml/pages/ProfileSelectionDialog.qml" line="+61"/>
         <source>Select user</source>
-        <translation type="unfinished"></translation>
+        <translation>Choisir un utilisateur</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ProfileSelectionDialog.qml" line="135"/>
-        <location filename="../apps/sailfish/qml/pages/ProfileSelectionDialog.qml" line="136"/>
-        <location filename="../apps/ubuntu/qml/components/ProfileSelectionDialog.qml" line="61"/>
-        <location filename="../apps/ubuntu/qml/components/ProfileSelectionDialog.qml" line="66"/>
+        <location line="+74"/>
+        <location line="+1"/>
         <source>Lock code</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/ProfileSelectionDialog.qml" line="79"/>
-        <source>OK</source>
-        <translation type="unfinished">Valider</translation>
+        <translation>Code de verrouillage</translation>
     </message>
 </context>
 <context>
     <name>Profiles</name>
     <message>
-        <location filename="../libkodimote/profiles.cpp" line="37"/>
+        <location filename="../libkodimote/profiles.cpp" line="+37"/>
         <source>Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Profils</translation>
     </message>
 </context>
 <context>
     <name>PvrMenu</name>
     <message>
-        <location filename="../libkodimote/pvrmenu.cpp" line="32"/>
+        <location filename="../libkodimote/pvrmenu.cpp" line="+32"/>
         <source>TV Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>Chaînes TV</translation>
     </message>
     <message>
-        <location filename="../libkodimote/pvrmenu.cpp" line="37"/>
+        <location line="+5"/>
         <source>Radio Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>Stations de radio</translation>
     </message>
     <message>
-        <location filename="../libkodimote/pvrmenu.cpp" line="42"/>
+        <location line="+5"/>
         <source>Recordings</source>
-        <translation type="unfinished"></translation>
+        <translation>Enregistrements</translation>
     </message>
     <message>
-        <location filename="../libkodimote/pvrmenu.cpp" line="50"/>
+        <location line="+8"/>
         <source>Live TV</source>
-        <translation type="unfinished"></translation>
+        <translation>TV en direct</translation>
     </message>
 </context>
 <context>
     <name>RecentItems</name>
     <message>
-        <location filename="../libkodimote/recentitems.cpp" line="38"/>
+        <location filename="../libkodimote/recentitems.cpp" line="+38"/>
         <source>Albums</source>
         <translation>Albums</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recentitems.cpp" line="44"/>
+        <location line="+6"/>
         <source>Songs</source>
         <translation>Morceaux</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recentitems.cpp" line="50"/>
+        <location line="+6"/>
         <source>Movies</source>
         <translation>Films</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recentitems.cpp" line="56"/>
+        <location line="+6"/>
         <source>Episodes</source>
         <translation>Épisodes</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recentitems.cpp" line="62"/>
+        <location line="+6"/>
         <source>Music Videos</source>
-        <translation>Clip vidéos</translation>
+        <translation>Clips vidéo</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recentitems.cpp" line="106"/>
+        <location line="+44"/>
         <source>Recently added</source>
         <translation>Ajoutés récemment</translation>
     </message>
@@ -2053,327 +1068,198 @@
 <context>
     <name>Recordings</name>
     <message>
-        <location filename="../libkodimote/recordings.cpp" line="40"/>
+        <location filename="../libkodimote/recordings.cpp" line="+40"/>
         <source>Recordings</source>
-        <translation type="unfinished"></translation>
+        <translation>Enregistrements</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recordings.cpp" line="148"/>
-        <location filename="../libkodimote/recordings.cpp" line="160"/>
+        <location line="+108"/>
+        <location line="+12"/>
         <source>%1 recordings</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 enregistrements</translation>
     </message>
     <message>
-        <location filename="../libkodimote/recordings.cpp" line="188"/>
+        <location line="+28"/>
         <source>All recordings</source>
-        <translation type="unfinished"></translation>
+        <translation>Tous les enregistrements</translation>
     </message>
 </context>
 <context>
     <name>ResumeDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ResumeDialog.qml" line="32"/>
+        <location filename="../apps/sailfish/qml/pages/ResumeDialog.qml" line="+32"/>
         <source>Resume</source>
-        <translation type="unfinished"></translation>
+        <translation>Reprendre</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/ResumeDialog.qml" line="44"/>
+        <location line="+12"/>
         <source>Do you want to resume playback at %1?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/ResumeDialog.qml" line="34"/>
-        <source>Resume at %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/ResumeDialog.qml" line="42"/>
-        <source>Start from beginning</source>
-        <translation type="unfinished"></translation>
+        <translation>Voulez-vous reprendre la lecture à %1 ?</translation>
     </message>
 </context>
 <context>
     <name>Seasons</name>
     <message>
-        <location filename="../libkodimote/seasons.cpp" line="174"/>
+        <location filename="../libkodimote/seasons.cpp" line="+180"/>
         <source>Seasons</source>
         <translation>Saisons</translation>
     </message>
 </context>
 <context>
+    <name>SendTextDialog</name>
+    <message>
+        <location filename="../apps/sailfish/qml/pages/SendTextDialog.qml" line="+27"/>
+        <source>Send</source>
+        <translation>Envoyer</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Text for the input field opened in Kodi</source>
+        <translation>Texte pour le champ de saisie ouvert dans Kodi</translation>
+    </message>
+</context>
+<context>
     <name>SettingsDialog</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="40"/>
+        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="+40"/>
         <source>Save</source>
         <translation>Enregistrer</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="56"/>
+        <location line="+16"/>
         <source>Look and feel</source>
         <translation>Apparence</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="61"/>
+        <location line="+5"/>
         <source>Orientation:</source>
-        <translation type="unfinished"></translation>
+        <translation>Orientation :</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="62"/>
+        <location line="+1"/>
         <source>Sets the preferred screen orientation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Définit l&apos;orientation préférée de l&apos;écran.</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="66"/>
+        <location line="+4"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>Portrait</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="69"/>
+        <location line="+3"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>Paysage</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="72"/>
+        <location line="+3"/>
         <source>Dynamic</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatique</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="79"/>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="71"/>
+        <location line="+7"/>
         <source>Use Thumbnails</source>
         <translation>Utiliser des miniatures</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="90"/>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="75"/>
+        <location line="+11"/>
         <source>Ignore articles for sorting</source>
         <translation>Ignorer les articles pour le tri</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="96"/>
+        <location line="+6"/>
         <source>Enable haptics on keypad</source>
-        <translation type="unfinished"></translation>
+        <translation>Vibrer à l&apos;appui sur la télécommande</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="102"/>
+        <location line="+6"/>
+        <source>Remote with buttons instead of the touch pad</source>
+        <translation>Télécommande à boutons au lieu du pavé tactile</translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Prevent display blanking on keypad</source>
-        <translation type="unfinished"></translation>
+        <translation>Garder l&apos;écran allumé sur la télécommande</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="107"/>
+        <location line="+5"/>
         <source>Used media</source>
         <translation>Médias utilisés</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="114"/>
+        <location line="+7"/>
         <source>Music</source>
         <translation>Musique</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="120"/>
+        <location line="+6"/>
         <source>Videos</source>
         <translation>Vidéos</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="130"/>
+        <location line="+10"/>
         <source>Pictures</source>
         <translation>Images</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="136"/>
+        <location line="+6"/>
         <source>Live TV</source>
-        <translation type="unfinished"></translation>
+        <translation>TV en direct</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="144"/>
+        <location line="+8"/>
         <source>Phone calls</source>
         <translation>Appels téléphoniques</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="149"/>
+        <location line="+5"/>
         <source>Change volume</source>
         <translation>Modifier le volume</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="164"/>
+        <location line="+15"/>
         <source>Pause video</source>
         <translation>Mettre en pause la vidéo</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="169"/>
+        <location line="+5"/>
         <source>Pause music</source>
         <translation>Mettre en pause la musique</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/SettingsDialog.qml" line="174"/>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="98"/>
+        <location line="+5"/>
         <source>Show call notifications</source>
         <translation>Afficher les notifications des appels</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="40"/>
-        <source>Settings</source>
-        <translation>Paramètres</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="79"/>
-        <source>Change volume during calls</source>
-        <translation>Modifier le volume pendant les appels</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="88"/>
-        <source>Pause video during calls</source>
-        <translation>Mettre en pause la vidéo durant les appels</translation>
-    </message>
-    <message>
-        <location filename="../apps/generic/ui/settingsdialog.cpp" line="92"/>
-        <source>Pause music during calls</source>
-        <translation>Mettre en pause la musique durant les appels</translation>
-    </message>
-</context>
-<context>
-    <name>SettingsSheet</name>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="26"/>
-        <source>Save</source>
-        <translation>Enregistrer</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="27"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="40"/>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="18"/>
-        <source>Look and feel</source>
-        <translation>Apparence</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="46"/>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="31"/>
-        <source>Invert theme</source>
-        <translation>Inverser le thème</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="51"/>
-        <source>Use Thumbnails</source>
-        <translation>Utiliser des miniatures</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="56"/>
-        <source>Keep display on when charging</source>
-        <translation>Garder l’écran allumé pendant la charge</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="61"/>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="59"/>
-        <source>Ignore articles for sorting</source>
-        <translation>Ignorer les articles pour le tri</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="69"/>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="81"/>
-        <source>Music</source>
-        <translation>Musique</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="75"/>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="91"/>
-        <source>Videos</source>
-        <translation>Vidéos</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="85"/>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="101"/>
-        <source>Pictures</source>
-        <translation>Images</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="91"/>
-        <source>TV Channels</source>
-        <translation>Chaînes de télévision</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="98"/>
-        <source>Phone calls</source>
-        <translation>Appels téléphoniques</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="104"/>
-        <source>Change volume</source>
-        <translation>Modifier le volume</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="117"/>
-        <source>Pause video</source>
-        <translation>Mettre la vidéo en pause</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="122"/>
-        <source>Pause music</source>
-        <translation>Mettre la musique en pause</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/SettingsSheet.qml" line="127"/>
-        <source>Show call notifications</source>
-        <translation>Afficher les notifications des appels</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="9"/>
-        <source>Settings</source>
-        <translation type="unfinished">Paramètres</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="45"/>
-        <source>Keep display on</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="65"/>
-        <source>Used media</source>
-        <translation>Média utilisé</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="112"/>
-        <source>Live TV</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/SettingsSheet.qml" line="169"/>
-        <source>Close</source>
-        <translation>Fermer</translation>
     </message>
 </context>
 <context>
     <name>Shares</name>
     <message>
-        <location filename="../libkodimote/shares.cpp" line="35"/>
+        <location filename="../libkodimote/shares.cpp" line="+35"/>
         <source>Music</source>
         <translation>Musique</translation>
     </message>
     <message>
-        <location filename="../libkodimote/shares.cpp" line="41"/>
+        <location line="+6"/>
         <source>Videos</source>
         <translation>Vidéos</translation>
     </message>
     <message>
-        <location filename="../libkodimote/shares.cpp" line="117"/>
+        <location line="+76"/>
         <source>Music Files</source>
         <translation>Fichiers audio</translation>
     </message>
     <message>
-        <location filename="../libkodimote/shares.cpp" line="119"/>
+        <location line="+2"/>
         <source>Video Files</source>
         <translation>Fichiers vidéo</translation>
     </message>
     <message>
-        <location filename="../libkodimote/shares.cpp" line="121"/>
+        <location line="+2"/>
         <source>Picture Files</source>
         <translation>Fichiers image</translation>
     </message>
     <message>
-        <location filename="../libkodimote/shares.cpp" line="123"/>
+        <location line="+2"/>
         <source>Shares</source>
         <translation>Partages</translation>
     </message>
@@ -2381,82 +1267,64 @@
 <context>
     <name>Songs</name>
     <message>
-        <location filename="../libkodimote/songs.cpp" line="225"/>
+        <location filename="../libkodimote/songs.cpp" line="+225"/>
         <source>Songs</source>
         <translation>Morceaux</translation>
     </message>
 </context>
 <context>
-    <name>TimePicker</name>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/TimePicker.qml" line="26"/>
-        <source>Time</source>
-        <translation>Jour</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/TimePicker.qml" line="51"/>
-        <source>Hour</source>
-        <translation>Heure</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/components/TimePicker.qml" line="63"/>
-        <source>Minute</source>
-        <translation>Minute</translation>
-    </message>
-</context>
-<context>
     <name>TvShows</name>
     <message>
-        <location filename="../libkodimote/tvshows.cpp" line="203"/>
+        <location filename="../libkodimote/tvshows.cpp" line="+203"/>
         <source>TV Shows</source>
-        <translation>Séries télévisés</translation>
+        <translation>Séries télévisées</translation>
     </message>
 </context>
 <context>
     <name>VideoLibrary</name>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="36"/>
+        <location filename="../libkodimote/videolibrary.cpp" line="+36"/>
         <source>Movies</source>
         <translation>Films</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="41"/>
+        <location line="+5"/>
         <source>TV Shows</source>
-        <translation>Séries télévisés</translation>
+        <translation>Séries télévisées</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="46"/>
+        <location line="+5"/>
         <source>Music Videos</source>
         <translation>Clips vidéo</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="51"/>
+        <location line="+5"/>
         <source>Recently added</source>
         <translation>Ajoutés récemment</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="56"/>
+        <location line="+5"/>
         <source>Playlists</source>
-        <translation type="unfinished"></translation>
+        <translation>Listes de lecture</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="61"/>
-        <location filename="../libkodimote/videolibrary.cpp" line="86"/>
+        <location line="+5"/>
+        <location line="+25"/>
         <source>Video Add-ons</source>
-        <translation type="unfinished"></translation>
+        <translation>Extensions vidéo</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="66"/>
+        <location line="-20"/>
         <source>Files</source>
-        <translation type="unfinished">Fichiers</translation>
+        <translation>Fichiers</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="84"/>
+        <location line="+18"/>
         <source>Video playlists</source>
-        <translation type="unfinished"></translation>
+        <translation>Listes de lecture vidéo</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videolibrary.cpp" line="107"/>
+        <location line="+23"/>
         <source>Video Library</source>
         <translation>Vidéothèque</translation>
     </message>
@@ -2464,285 +1332,37 @@
 <context>
     <name>VideoPlaylist</name>
     <message>
-        <location filename="../libkodimote/videoplaylist.cpp" line="166"/>
+        <location filename="../libkodimote/videoplaylist.cpp" line="+172"/>
         <source>Now Playing</source>
         <translation>Lecture en cours</translation>
     </message>
     <message>
-        <location filename="../libkodimote/videoplaylist.cpp" line="166"/>
+        <location line="+0"/>
         <source>Videos</source>
         <translation>Vidéos</translation>
     </message>
 </context>
 <context>
-    <name>WriteNfcTagSheet</name>
-    <message>
-        <location filename="../apps/harmattan/qml/WriteNfcTagSheet.qml" line="46"/>
-        <source>Tap a NFC tag to write XBMC connection information to it. You can then use the tag to connect to this XBMC.</source>
-        <translation>Appuyez sur l&apos;étiquette NFC pour y écrire les informations de la connexion XBMC. Vous pouvez ensuite utiliser l&apos;étiquette pour cette connexion à XBMC. </translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/WriteNfcTagSheet.qml" line="58"/>
-        <source>Close</source>
-        <translation>Fermer</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/WriteNfcTagSheet.qml" line="70"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/WriteNfcTagSheet.qml" line="70"/>
-        <source>Write NFC Tag</source>
-        <translation>Écrire l&apos;étiquette NFC</translation>
-    </message>
-</context>
-<context>
     <name>YouTubeSendPage</name>
     <message>
-        <location filename="../apps/sailfish/qml/pages/YouTubeSendPage.qml" line="54"/>
+        <location filename="../apps/sailfish/qml/pages/YouTubeSendPage.qml" line="+55"/>
         <source>YouTube</source>
-        <translation type="unfinished"></translation>
+        <translation>YouTube</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/YouTubeSendPage.qml" line="57"/>
+        <location line="+3"/>
         <source>YouTube URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresse YouTube</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/YouTubeSendPage.qml" line="64"/>
+        <location line="+7"/>
         <source>Enter YouTube URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Saisissez une adresse YouTube</translation>
     </message>
     <message>
-        <location filename="../apps/sailfish/qml/pages/YouTubeSendPage.qml" line="72"/>
+        <location line="+9"/>
         <source>Play</source>
-        <translation type="unfinished">Lire</translation>
-    </message>
-</context>
-<context>
-    <name>main</name>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="99"/>
-        <source>Connect...</source>
-        <translation>Connexion...</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="110"/>
-        <source>Quit xbmc</source>
-        <translation>Quitter XBMC</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="117"/>
-        <source>Write NFC Tag</source>
-        <translation>Écrire l&apos;étiquette NFC</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="129"/>
-        <source>Settings</source>
-        <translation>Paramètres</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="142"/>
-        <source>About</source>
-        <translation>À propos</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="210"/>
-        <location filename="../apps/harmattan/qml/main.qml" line="231"/>
-        <location filename="../apps/harmattan/qml/main.qml" line="253"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="473"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="599"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="658"/>
-        <source>OK</source>
-        <translation>Valider</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="211"/>
-        <location filename="../apps/harmattan/qml/main.qml" line="232"/>
-        <location filename="../apps/harmattan/qml/main.qml" line="254"/>
-        <location filename="../apps/harmattan/qml/main.qml" line="359"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="287"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="464"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="594"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="665"/>
-        <source>Cancel</source>
-        <translation>Annuler</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="333"/>
-        <source>Quit</source>
-        <translation>Quitter</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="337"/>
-        <source>Shutdown</source>
-        <translation>Éteindre</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="342"/>
-        <source>Reboot</source>
-        <translation>Redémarrer</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="347"/>
-        <source>Suspend</source>
-        <translation>Suspendre</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="352"/>
-        <source>Hibernate</source>
-        <translation>Mettre en veille</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="398"/>
-        <source>Copyright</source>
-        <translation>Copyright</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="405"/>
-        <source>Close</source>
-        <translation>Fermer</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="412"/>
-        <source>Donate</source>
-        <translation>Faire un don</translation>
-    </message>
-    <message>
-        <location filename="../apps/harmattan/qml/main.qml" line="418"/>
-        <source>Flattr</source>
-        <translation>Flattr</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="134"/>
-        <source>Connecting...</source>
-        <translation>Connexion...</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="134"/>
-        <source>Select Host</source>
-        <translation>Sélectionner un hôte</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="232"/>
-        <source>Searching for Kodi hosts.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="241"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="281"/>
-        <source>Please enable the following options in the Services settings of Kodi:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="242"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="282"/>
-        <source>Allow control of Kodi via HTTP</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="243"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="283"/>
-        <source>Allow programs on other systems to control Kodi</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="244"/>
-        <source>Announce these services to other systems via Zeroconf</source>
-        <translation>Annoncer ces services à d&apos;autres systèmes via Zeroconf</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="245"/>
-        <source>If you don&apos;t use Zeroconf, add a host manually.</source>
-        <translation>Si vous n&apos;utilisez pas Zeroconf, ajoutez un hôte manuellement.</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="311"/>
-        <source>Remove</source>
-        <translation>Supprimer</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="316"/>
-        <source>Wake up</source>
-        <translation>Réveiller</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="321"/>
-        <source>Edit</source>
-        <translation>Modifier</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="333"/>
-        <source>Host settings</source>
-        <translation>Paramètres de l&apos;hôte</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="345"/>
-        <source>Name:</source>
-        <translation>Nom :</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="377"/>
-        <source>Hostname or IP Address:</source>
-        <translation>Nom d&apos;hôte ou adresse IP :</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="385"/>
-        <source>Port:</source>
-        <translation>Port :</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="393"/>
-        <source>Mac Address:</source>
-        <translation>Adresse MAC :</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="403"/>
-        <source>Volume</source>
-        <translation>Volume</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="408"/>
-        <source>Custom Stepping</source>
-        <translation>Défilement personnalisé</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="408"/>
-        <source>Up or down</source>
-        <translation>Haut ou bas</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="408"/>
-        <source>Custom script</source>
-        <translation>Script personnalisé</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="435"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="443"/>
-        <source>Up command</source>
-        <translation>Commande haut</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="447"/>
-        <location filename="../apps/ubuntu/qml/main.qml" line="455"/>
-        <source>Down command</source>
-        <translation>Commande bas</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="572"/>
-        <source>Kodi on %1 requires authentication:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="576"/>
-        <source>Username</source>
-        <translation>Identifiant</translation>
-    </message>
-    <message>
-        <location filename="../apps/ubuntu/qml/main.qml" line="583"/>
-        <source>Password</source>
-        <translation>Mot de passe</translation>
+        <translation>Lire</translation>
     </message>
 </context>
 </TS>
