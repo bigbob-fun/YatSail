@@ -64,8 +64,15 @@ void ProtocolManager::execute(const QUrl &url)
     // to youtube:// uris for now.
     // Probably we should change the registering of handlers
     // to allow specifying more than just schemes.
-    if (finalUrl.host().contains("youtube")) {
-        finalUrl = "youtube:///video/" + QUrlQuery(url.query()).queryItemValue("v");
+    const QString host = url.host();
+    if (host == "youtu.be" || host.contains("youtube")) {
+        // https://www.youtube.com/watch?v=<id>
+        QString videoId = QUrlQuery(url.query()).queryItemValue("v");
+        if (videoId.isEmpty()) {
+            // https://youtu.be/<id>, https://www.youtube.com/shorts/<id>, /live/<id>
+            videoId = url.path().section('/', -1, -1, QString::SectionSkipEmpty);
+        }
+        finalUrl = "youtube:///video/" + videoId;
     }
 
     if (!m_handlers.contains(finalUrl.scheme())) {
