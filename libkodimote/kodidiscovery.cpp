@@ -166,7 +166,10 @@ void KodiDiscovery::readDatagram()
 
         KodiHost *host = new KodiHost();
 
-        for (int i = 0; i < answerCount; ++i) {
+        // Responders may put the SRV and A records in the additional section (RFC 6763, 12.1),
+        // Kodi on Android TV does. All three sections use the same record format.
+        int recordCount = answerCount + authorityCount + additionalCount;
+        for (int i = 0; i < recordCount && index < datagram.length(); ++i) {
             parseDatagram(datagram, index, RecordTypeAnswer, host);
         }
 
