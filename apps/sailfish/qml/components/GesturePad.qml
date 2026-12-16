@@ -31,6 +31,9 @@ Item {
     width: parent.width
 
     property int scrollCounter: 0
+    // Not during the tutorial, it explains the gestures
+    property bool arrowButtons: settings.arrowButtonsEnabled
+                                && settings.introStep >= Settings.IntroStepDone
 
     signal centerClicked;
     signal topleftClicked;
@@ -180,16 +183,19 @@ Item {
         Image {
             anchors.fill: parent
             source: "../icons/pad-separator.png"
+            visible: !root.arrowButtons
         }
 
         Loader {
             id: rightArrows
+            visible: !root.arrowButtons
             anchors.centerIn: parent
             anchors.horizontalCenterOffset: parent.width / 4.5
             sourceComponent: arrows
         }
         Loader {
             id: leftArrows
+            visible: !root.arrowButtons
             anchors.centerIn: parent
             anchors.horizontalCenterOffset: -parent.width / 4.5
             rotation: 180
@@ -197,6 +203,7 @@ Item {
         }
         Loader {
             id: downArrows
+            visible: !root.arrowButtons
             anchors.centerIn: parent
             anchors.verticalCenterOffset: parent.height / 4.5
             rotation: 90
@@ -204,6 +211,7 @@ Item {
         }
         Loader {
             id: upArrows
+            visible: !root.arrowButtons
             anchors.centerIn: parent
             anchors.verticalCenterOffset: -parent.height / 4.5
             rotation: -90
@@ -279,6 +287,9 @@ Item {
             var dy = mouseY - starty
             var dxAbs = Math.abs(dx)
             var dyAbs = Math.abs(dy)
+
+            if (root.arrowButtons)
+                return // no swiping, only the corners are used
 
             if (pressTimer.running) {
                 if (pressTimer.triggerCount > 0)
@@ -386,6 +397,9 @@ Item {
                     return
                 }
 
+                if (root.arrowButtons && quadrant === 0)
+                    return // between the buttons
+
                 emitClick(quadrant, longPress)
                 if (quadrant === 0)
                     animateAll()
@@ -450,5 +464,16 @@ Item {
                 }
             }
         }
+    }
+
+    ArrowButtons {
+        anchors.fill: bgImage
+        visible: root.arrowButtons
+        onFeedback: if (settings.hapticsEnabled) rumbleEffectPress.start(1)
+        onUpPressed: keys.up()
+        onDownPressed: keys.down()
+        onLeftPressed: keys.left()
+        onRightPressed: keys.right()
+        onOkPressed: root.centerClicked()
     }
 }

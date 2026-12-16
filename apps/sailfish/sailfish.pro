@@ -33,6 +33,7 @@ OTHER_FILES += \
     qml/pages/AddHostDialog.qml \
     qml/pages/BrowserPage.qml \
     qml/components/Thumbnail.qml \
+    qml/components/ArrowButtons.qml \
     qml/icons/icon-cover-stop.png \
     qml/icons/icon-cover-stop-rev.png \
     qml/pages/ConnectionDialog.qml \

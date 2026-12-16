@@ -98,6 +98,12 @@ Dialog {
             }
 
             TextSwitch {
+                id: arrowButtonsEnabled
+                text: qsTr("Arrow buttons instead of the touch pad")
+                checked: settings.arrowButtonsEnabled
+            }
+
+            TextSwitch {
                 id: preventDimEnabled
                 text: qsTr("Prevent display blanking on keypad")
                 checked: settings.preventDimEnabled
@@ -191,6 +197,11 @@ Dialog {
         settings.picturesEnabled = picturesEnabled.checked
         settings.pvrEnabled = pvrEnabled.checked
         settings.hapticsEnabled = hapticsEnabled.checked
+        settings.arrowButtonsEnabled = arrowButtonsEnabled.checked
+        if (arrowButtonsEnabled.checked) {
+            // The tutorial only explains the gestures of the touch pad
+            settings.introStep = Settings.IntroStepDone
+        }
         settings.preventDimEnabled = preventDimEnabled.checked
         settings.orientation = orientation.currentIndex
     }

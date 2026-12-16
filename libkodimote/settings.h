@@ -42,6 +42,7 @@ class Settings : public QObject
     Q_PROPERTY(bool picturesEnabled READ picturesEnabled WRITE setPicturesEnabled NOTIFY picturesEnabledChanged)
     Q_PROPERTY(bool pvrEnabled READ pvrEnabled WRITE setPvrEnabled NOTIFY pvrEnabledChanged)
     Q_PROPERTY(bool hapticsEnabled READ hapticsEnabled WRITE setHapticsEnabled NOTIFY hapticsEnabledChanged)
+    Q_PROPERTY(bool arrowButtonsEnabled READ arrowButtonsEnabled WRITE setArrowButtonsEnabled NOTIFY arrowButtonsEnabledChanged)
     Q_PROPERTY(bool preventDimEnabled READ preventDimEnabled WRITE setPreventDimEnabled NOTIFY preventDimEnabledChanged)
     Q_PROPERTY(int orientation READ orientation WRITE setOrientation NOTIFY orientationChanged)
     Q_PROPERTY(IntroStep introStep READ introStep WRITE setIntroStep NOTIFY introStepChanged)
@@ -103,6 +104,9 @@ public:
     bool hapticsEnabled() const;
     void setHapticsEnabled(bool enabled);
 
+    bool arrowButtonsEnabled() const;
+    void setArrowButtonsEnabled(bool enabled);
+
     bool preventDimEnabled() const;
     void setPreventDimEnabled(bool enabled);
 
@@ -135,6 +139,7 @@ signals:
     void picturesEnabledChanged();
     void pvrEnabledChanged();
     void hapticsEnabledChanged();
+    void arrowButtonsEnabledChanged();
     void preventDimEnabledChanged();
     void orientationChanged();
     void introStepChanged();

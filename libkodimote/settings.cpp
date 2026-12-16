@@ -212,6 +212,19 @@ void Settings::setHapticsEnabled(bool enabled)
     emit hapticsEnabledChanged();
 }
 
+bool Settings::arrowButtonsEnabled() const
+{
+    QSettings settings;
+    return settings.value("ArrowButtonsEnabled", false).toBool();
+}
+
+void Settings::setArrowButtonsEnabled(bool enabled)
+{
+    QSettings settings;
+    settings.setValue("ArrowButtonsEnabled", enabled);
+    emit arrowButtonsEnabledChanged();
+}
+
 bool Settings::preventDimEnabled() const
 {
     QSettings settings;
