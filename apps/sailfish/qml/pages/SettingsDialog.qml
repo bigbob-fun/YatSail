@@ -99,7 +99,7 @@ Dialog {
 
             TextSwitch {
                 id: arrowButtonsEnabled
-                text: qsTr("Arrow buttons instead of the touch pad")
+                text: qsTr("Remote with buttons instead of the touch pad")
                 checked: settings.arrowButtonsEnabled
             }
 

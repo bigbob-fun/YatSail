@@ -34,6 +34,10 @@ OTHER_FILES += \
     qml/pages/BrowserPage.qml \
     qml/components/Thumbnail.qml \
     qml/components/ArrowButtons.qml \
+    qml/components/RemoteButton.qml \
+    qml/components/RemotePad.qml \
+    qml/pages/PowerPage.qml \
+    qml/pages/SendTextDialog.qml \
     qml/icons/icon-cover-stop.png \
     qml/icons/icon-cover-stop-rev.png \
     qml/pages/ConnectionDialog.qml \

@@ -613,6 +613,13 @@ void Kodi::volumeDown()
     }
 }
 
+void Kodi::toggleMute()
+{
+    QVariantMap map;
+    map.insert("mute", "toggle");
+    KodiConnection::sendCommand("Application.SetMute", map);
+}
+
 void Kodi::sendNotification(const QString &header, const QString &text)
 {
     QVariantMap params;
@@ -650,6 +657,14 @@ void Kodi::switchToWindow(Kodi::GuiWindow window)
         break;
     case GuiWindowLiveTV:
         params.insert("window", "tv");
+        break;
+    case GuiWindowMovies:
+        params.insert("window", "videos");
+        params.insert("parameters", QVariantList() << "videodb://movies/titles/" << "return");
+        break;
+    case GuiWindowTvShows:
+        params.insert("window", "videos");
+        params.insert("parameters", QVariantList() << "videodb://tvshows/titles/" << "return");
         break;
     }
 

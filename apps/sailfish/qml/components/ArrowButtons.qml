@@ -32,108 +32,61 @@ Item {
     signal okPressed
     signal feedback
 
-    Component {
-        id: buttonComponent
-
-        MouseArea {
-            id: button
-
-            width: root.buttonSize
-            height: width
-            preventStealing: true
-
-            onPressed: {
-                root.feedback()
-                action()
-                if (repeats) {
-                    repeatTimer.interval = 500
-                    repeatTimer.restart()
-                }
-            }
-            onReleased: repeatTimer.stop()
-            onCanceled: repeatTimer.stop()
-
-            Timer {
-                id: repeatTimer
-                repeat: true
-                onTriggered: {
-                    interval = 150
-                    button.action()
-                }
-            }
-
-            Rectangle {
-                anchors.fill: parent
-                radius: Theme.paddingMedium
-                color: Theme.rgba(button.pressed && button.containsMouse
-                                  ? Theme.highlightBackgroundColor : Theme.primaryColor,
-                                  button.pressed && button.containsMouse ? 0.5 : 0.12)
-            }
-
-            Icon {
-                anchors.centerIn: parent
-                visible: iconName.length > 0
-                source: iconName.length > 0 ? "image://theme/" + iconName : ""
-                highlighted: button.pressed
-            }
-
-            Label {
-                anchors.centerIn: parent
-                visible: iconName.length === 0
-                text: "OK"
-                font.pixelSize: Theme.fontSizeLarge
-                highlighted: button.pressed
-            }
-
-            function action() {
-                switch (direction) {
-                case "up": root.upPressed(); break
-                case "down": root.downPressed(); break
-                case "left": root.leftPressed(); break
-                case "right": root.rightPressed(); break
-                default: root.okPressed()
-                }
-            }
-        }
-    }
-
-    Loader {
-        property string direction: "up"
-        property string iconName: "icon-m-up"
-        property bool repeats: true
+    RemoteButton {
+        width: root.buttonSize
+        height: width
         anchors.centerIn: parent
+        iconScale: 0.48
         anchors.verticalCenterOffset: -root.offset
-        sourceComponent: buttonComponent
+        iconName: "up"
+        accent: true
+        repeats: true
+        onPressed: root.feedback()
+        onTriggered: root.upPressed()
     }
-    Loader {
-        property string direction: "down"
-        property string iconName: "icon-m-down"
-        property bool repeats: true
+    RemoteButton {
+        width: root.buttonSize
+        height: width
         anchors.centerIn: parent
+        iconScale: 0.48
         anchors.verticalCenterOffset: root.offset
-        sourceComponent: buttonComponent
+        iconName: "down"
+        accent: true
+        repeats: true
+        onPressed: root.feedback()
+        onTriggered: root.downPressed()
     }
-    Loader {
-        property string direction: "left"
-        property string iconName: "icon-m-left"
-        property bool repeats: true
+    RemoteButton {
+        width: root.buttonSize
+        height: width
         anchors.centerIn: parent
+        iconScale: 0.48
         anchors.horizontalCenterOffset: -root.offset
-        sourceComponent: buttonComponent
+        iconName: "left"
+        accent: true
+        repeats: true
+        onPressed: root.feedback()
+        onTriggered: root.leftPressed()
     }
-    Loader {
-        property string direction: "right"
-        property string iconName: "icon-m-right"
-        property bool repeats: true
+    RemoteButton {
+        width: root.buttonSize
+        height: width
         anchors.centerIn: parent
+        iconScale: 0.48
         anchors.horizontalCenterOffset: root.offset
-        sourceComponent: buttonComponent
+        iconName: "right"
+        accent: true
+        repeats: true
+        onPressed: root.feedback()
+        onTriggered: root.rightPressed()
     }
-    Loader {
-        property string direction: "ok"
-        property string iconName: ""
-        property bool repeats: false
+    RemoteButton {
+        width: root.buttonSize
+        height: width
         anchors.centerIn: parent
-        sourceComponent: buttonComponent
+        iconScale: 0.48
+        iconName: "ok"
+        onPressed: root.feedback()
+        onTriggered: root.okPressed()
     }
 }

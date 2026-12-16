@@ -81,7 +81,9 @@ public:
         GuiWindowPictures,
         GuiWindowMusic,
         GuiWindowVideos,
-        GuiWindowLiveTV
+        GuiWindowLiveTV,
+        GuiWindowMovies,
+        GuiWindowTvShows
     };
 
     static Kodi *instance();
@@ -125,6 +127,7 @@ public:
     Q_INVOKABLE void restoreVolume();
     Q_INVOKABLE void volumeUp();
     Q_INVOKABLE void volumeDown();
+    Q_INVOKABLE void toggleMute();
 
     Q_INVOKABLE void sendNotification(const QString &header, const QString &text);
 

@@ -41,7 +41,24 @@ Page {
                                  && keypad.status == PageStatus.Active)
                                 || cover.status === Cover.Active)
                                && cover.status !== Cover.Deactivating
-                               && dockedControls.open
+                               && (dockedControls.open || remoteLayout)
+
+    // Full page remote with buttons. Landscape and pictures mode keep the other layout.
+    property bool remoteLayout: settings.arrowButtonsEnabled
+                                && settings.introStep >= Settings.IntroStepDone
+                                && isPortrait && !usePictureControls
+
+    function updateDockedControls() {
+        dockedControls.hideTemporary = status === PageStatus.Active
+                && (remoteLayout || settings.introStep < Settings.IntroStepDone)
+    }
+
+    onRemoteLayoutChanged: updateDockedControls()
+    onPlayerChanged: {
+        if (player) {
+            player.timerActive = timerActive
+        }
+    }
 
     HapticsEffect {
         id: rumbleEffect
@@ -55,27 +72,49 @@ Page {
     }
 
     onStatusChanged: {
+        updateDockedControls()
         if (status === PageStatus.Active) {
-            dockedControls.hideTemporary = settings.introStep < Settings.IntroStepDone
             pageStack.pushAttached("NowPlayingPage.qml")
-        } else {
-            dockedControls.hideTemporary = false
         }
     }
 
     onTimerActiveChanged: {
-        player.timerActive = timerActive
+        if (player) {
+            player.timerActive = timerActive
+        }
     }
 
     Connections {
         target: settings
-        onIntroStepChanged: {
-            dockedControls.hideTemporary = settings.introStep < Settings.IntroStepDone
+        onIntroStepChanged: updateDockedControls()
+    }
+
+    RemotePad {
+        anchors.fill: parent
+        visible: keypad.remoteLayout
+        title: kodi.connectedHostName
+        keys: keypad.keys
+        player: keypad.player
+        onWindowRequested: {
+            switch (name) {
+            case "home": keypad.keys.home(); break
+            case "movies": kodi.switchToWindow(Kodi.GuiWindowMovies); break
+            case "tvshows": kodi.switchToWindow(Kodi.GuiWindowTvShows); break
+            case "music": kodi.switchToWindow(Kodi.GuiWindowMusic); break
+            case "pictures": kodi.switchToWindow(Kodi.GuiWindowPictures); break
+            }
         }
+        onVolumeDownClicked: kodi.volumeDown()
+        onVolumeUpClicked: kodi.volumeUp()
+        onMuteClicked: kodi.toggleMute()
+        onPowerClicked: pageStack.push(Qt.resolvedUrl("PowerPage.qml"))
+        onKeyboardClicked: pageStack.push(Qt.resolvedUrl("SendTextDialog.qml"))
+        onNowPlayingClicked: pageStack.navigateForward()
     }
 
     SilicaFlickable {
         anchors.fill: parent
+        visible: !keypad.remoteLayout
         pressDelay: 0
 
         VerticalScrollDecorator {
