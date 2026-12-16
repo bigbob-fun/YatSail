@@ -23,7 +23,7 @@
 import QtQuick 2.2
 import Nemo.DBus 2.0
 
-// Receives links from the Sailfish OS share menu, see the "X-Share Method play"
+// Receives links and files from the Sailfish OS share menu, see the "X-Share Method play"
 // section in harbour-yatsail.desktop.
 //
 // This implements the D-Bus interface directly instead of using ShareProvider
@@ -34,6 +34,7 @@ DBusAdaptor {
     id: shareTarget
 
     signal linkShared(string link)
+    signal filesShared(var files)
 
     service: "harbour-yatsail.harbour-yatsail"
     path: "/share/play"
@@ -46,15 +47,28 @@ DBusAdaptor {
 
     function share(configuration) {
         var resources = configuration.resources || []
+        var link = ""
+        var files = []
         for (var i = 0; i < resources.length; ++i) {
-            // Shared text may contain more than the link, e.g. a title
-            var text = resources[i].data || resources[i].status || ""
-            var match = /https?:\/\/\S+/i.exec(text)
-            if (match) {
-                shareTarget.linkShared(match[0])
-                return
+            // A file is a path or an address, either directly or in "filePath"
+            var resource = resources[i]
+            var text = typeof resource === "string" ? resource
+                                                    : resource.filePath || resource.data || resource.status || ""
+            if (/^(\/|file:\/\/)/.test(text)) {
+                files.push(text)
+            } else if (!link) {
+                // Shared text may contain more than the link, e.g. a title
+                var match = /https?:\/\/\S+/i.exec(text)
+                link = match ? match[0] : ""
             }
         }
-        console.warn("No link found in the shared data")
+
+        if (files.length > 0) {
+            shareTarget.filesShared(files)
+        } else if (link) {
+            shareTarget.linkShared(link)
+        } else {
+            console.warn("No link or file found in the shared data")
+        }
     }
 }

@@ -728,6 +728,11 @@
         <source>Live TV</source>
         <translation>TV en direct</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>This phone</source>
+        <translation>Ce téléphone</translation>
+    </message>
 </context>
 <context>
     <name>MediaSelectionDialog</name>
@@ -1363,6 +1368,14 @@
         <location line="+9"/>
         <source>Play</source>
         <translation>Lire</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <location filename="../apps/sailfish/qml/main.qml" line="+130"/>
+        <source>Cannot send the file to Kodi</source>
+        <translation>Impossible d’envoyer le fichier à Kodi</translation>
     </message>
 </context>
 </TS>

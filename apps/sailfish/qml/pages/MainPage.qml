@@ -23,6 +23,7 @@
  ****************************************************************************/
 import QtQuick 2.2
 import Sailfish.Silica 1.0
+import Sailfish.Pickers 1.0
 import "../components/"
 
 Page {
@@ -68,7 +69,34 @@ Page {
         }
     }
 
+    // Files of this device, they are sent to Kodi by fileServer
+    Component {
+        id: filePickerComponent
+
+        MultiFilePickerDialog {
+            title: qsTr("This phone")
+            showSystemFiles: false
+            nameFilters: fileServer.nameFilters
+            // Return here from any folder
+            _maskedAcceptDestination: mainPage
+            acceptDestinationAction: PageStackAction.Pop
+
+            onAccepted: {
+                var files = []
+                for (var i = 0; i < selectedContent.count; ++i) {
+                    files.push(selectedContent.get(i).filePath)
+                }
+                fileServer.play(files)
+            }
+        }
+    }
+
     function browse(target) {
+        if (target === "device") {
+            pageStack.push(filePickerComponent)
+            return
+        }
+
         var menuModel = null
 
         for (var i = mainMenuModel.count; i--; ) {
@@ -277,6 +305,13 @@ Page {
             libraryTarget: "pvrMenu"
             target: "tv"
         }
+        ListElement {
+            icon: "image://theme/icon-m-device"
+            subtitle: ""
+            mode: "device"
+            target: "device"
+            hasMenu: false
+        }
     }
     ListModel {
         id: mainMenuModel
@@ -298,6 +333,9 @@ Page {
                 if (target === "tv") {
                     return qsTr("Live TV")
                 }
+                if (target === "device") {
+                    return qsTr("This phone")
+                }
             }
             return ""
         }
@@ -317,6 +355,7 @@ Page {
         if (settings.pvrEnabled && kodi.pvrAvailable) {
             mainMenuModel.append(mainMenuModelTemplate.get(3))
         }
+        mainMenuModel.append(mainMenuModelTemplate.get(4))
     }
 
     Connections {

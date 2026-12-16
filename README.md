@@ -11,9 +11,12 @@ YatSail keeps everything Kodimote does and adds new screens, inspired by the lay
 - **Remote with buttons**: arrows, OK, back, volume, mute, menu, full screen, info, text input, and shortcuts to movies, TV shows, music and pictures.
 - **Touch pad**: swipe for the arrows, hold after a swipe to repeat, tap for OK, press and hold for the context menu. The icon at the bottom right switches between the buttons and the touch pad.
 - **Now playing screen**: full page artwork, position, repeat, shuffle, audio track, subtitles and aspect ratio.
-- **Share menu**: share a link from the browser and choose "Play on Kodi". It handles direct video links and YouTube links (these need the YouTube add-on in Kodi).
+- **Play files from the phone**: choose "This phone" in the main menu, browse the folders and select one or more videos, songs or pictures. Kodi reads them directly from the phone over the local network.
+- **Share menu**: "Play on Kodi" in the Sailfish OS share menu, for files from Gallery or the file manager and for links from the browser. It handles direct video links and YouTube links (these need the YouTube add-on in Kodi).
 - **Fixes**: finding some Kodi hosts on the network, seeking with Kodi 19 and later, and the password is now masked.
 - **French**: complete translation.
+
+While Kodi plays files from the phone, keep YatSail open and the phone on the same network. Only the files you selected can be read, at a random address, until playback stops. The idea comes from [idok](https://github.com/metal3d/idok), which does this from the command line.
 
 The new screens are used in portrait. In landscape, YatSail shows the Kodimote screens. You can go back to the Kodimote remote in the settings.
 

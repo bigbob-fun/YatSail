@@ -1,8 +1,8 @@
-* Wed Dec 16 2026 COLIN Stephane <bigbob.fun@gmail.com> 1.0.0-1
+* Thu Dec 17 2026 COLIN Stephane <bigbob.fun@gmail.com> 1.0.0-3
 - First version of YatSail, based on Kodimote 2.2.4
 - Full page remote with buttons, and a touch pad
 - Full page now playing view
-- Play on Kodi entry in the share menu
+- Play files of the phone on Kodi: folder browser, and Play on Kodi entry in the share menu
 - Fix finding Kodi hosts that announce their address in additional records
 - Fix seeking with Kodi 19 and later
 - Mask the password when authenticating

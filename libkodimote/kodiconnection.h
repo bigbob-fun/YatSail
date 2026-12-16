@@ -22,6 +22,7 @@
 #define XBMCCONNECTION_H
 
 #include <QObject>
+#include <QHostAddress>
 #include <QTcpSocket>
 #include <QNetworkAccessManager>
 
@@ -40,6 +41,8 @@ void setAuthCredentials(const QString &username, const QString &password);
 bool connected();
 // Major version of the JSON-RPC API of the connected host
 int apiVersionMajor();
+// Address of this device on the connection to the host, null when not connected
+QHostAddress localAddress();
 QString connectionError();
 
 bool active();

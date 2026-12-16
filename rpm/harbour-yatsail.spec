@@ -15,13 +15,15 @@ Name:       harbour-yatsail
 
 Summary:    A remote control for Kodi with big buttons, based on Kodimote
 Version:    1.0.0
-Release:    1
+Release:    3
 Group:      Applications/Multimedia
 License:    GPLv3+
 URL:        https://github.com/bigbob-fun/YatSail
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
 Requires:   nemo-qml-plugin-dbus-qt5
+Requires:   sailfish-components-pickers-qt5
+Requires:   libkeepalive
 BuildRequires:  pkgconfig(sailfishapp) >= 1.0.2
 BuildRequires:  pkgconfig(Qt5Core)
 BuildRequires:  pkgconfig(Qt5Qml)

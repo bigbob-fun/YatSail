@@ -83,6 +83,7 @@ SOURCES +=  kodi.cpp \
             protocolhandlers/youtubeprotocolhandler.cpp \
             protocolhandlers/protocolmanager.cpp \
             protocolhandlers/nativeprotocolhandler.cpp \
+            fileserver.cpp \
             platformhelper.cpp \
             playlists.cpp \
             playlistcontent.cpp
@@ -150,6 +151,7 @@ HEADERS += libkodimote_global.h \
            protocolhandlers/youtubeprotocolhandler.h \
            protocolhandlers/protocolmanager.h \
            protocolhandlers/nativeprotocolhandler.h \
+           fileserver.h \
            platformhelper.h \
            playlists.h \
            playlistcontent.h

@@ -12,8 +12,8 @@ Description[de]=Auf Kodi abspielen
 Description[es]=Reproducir en Kodi
 Description[fr]=Lire sur Kodi
 Description[nl]=Afspelen op Kodi
-Capabilities=text/x-url;text/plain
-SupportsMultipleFiles=no
+Capabilities=text/x-url;text/plain;video/*;audio/*;image/*
+SupportsMultipleFiles=yes
 
 [X-Sailjail]
 Sandboxing=Disabled

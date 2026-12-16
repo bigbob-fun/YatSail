@@ -24,6 +24,7 @@
 #include <QtQuick>
 
 #include "libkodimote/eventclient.h"
+#include "libkodimote/fileserver.h"
 #include "libkodimote/kodi.h"
 #include "libkodimote/mpris2/mpriscontroller.h"
 #include "libkodimote/networkaccessmanagerfactory.h"
@@ -80,6 +81,8 @@ int main(int argc, char *argv[]) {
     view->engine()->rootContext()->setContextProperty("settings", &settings);
     view->engine()->rootContext()->setContextProperty("protocolManager",
                                                       &protocols);
+    view->engine()->rootContext()->setContextProperty("fileServer",
+                                                      FileServer::instance());
     view->setSource(SailfishApp::pathTo("qml/main.qml"));
 
     view->show();

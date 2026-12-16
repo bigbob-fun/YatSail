@@ -22,6 +22,7 @@
  ****************************************************************************/
 import QtQuick 2.2
 import Sailfish.Silica 1.0
+import Nemo.KeepAlive 1.1
 import "pages"
 import "components"
 import "cover"
@@ -109,6 +110,20 @@ ApplicationWindow {
             // When not connected yet, the link is played as soon as a connection is made
             protocolManager.execute(link)
         }
+        onFilesShared: {
+            appWindow.activate()
+            fileServer.play(files)
+        }
+    }
+
+    // Kodi reads the files from this device, so it has to stay awake meanwhile
+    KeepAlive {
+        enabled: fileServer.active
+    }
+
+    Connections {
+        target: fileServer
+        onFailed: Notices.show(qsTr("Cannot send the file to Kodi"), Notice.Long)
     }
 
     Keys.onVolumeDownPressed: {
@@ -123,7 +138,7 @@ ApplicationWindow {
         target: kodi
         property: "active"
         //!== Inactive to try to minimize all the switches when maximizing and minimizing the app
-        value: Qt.application.active || cover.status !== Cover.Inactive
+        value: Qt.application.active || cover.status !== Cover.Inactive || fileServer.active
     }
 
     function addHost() {

@@ -106,6 +106,11 @@ int apiVersionMajor()
     return instance()->apiVersionMajor();
 }
 
+QHostAddress localAddress()
+{
+    return instance()->localAddress();
+}
+
 QString connectionError()
 {
     return instance()->connectionError();
@@ -686,6 +691,15 @@ bool KodiConnectionPrivate::connected()
 int KodiConnectionPrivate::apiVersionMajor() const
 {
     return m_kodiVersionMajor;
+}
+
+QHostAddress KodiConnectionPrivate::localAddress() const
+{
+    QHostAddress address = m_socket->localAddress();
+    // An IPv4 address may be reported as ::ffff:a.b.c.d
+    bool isIpv4 = false;
+    const quint32 ipv4 = address.toIPv4Address(&isIpv4);
+    return isIpv4 ? QHostAddress(ipv4) : address;
 }
 
 QString KodiConnectionPrivate::connectionError()
