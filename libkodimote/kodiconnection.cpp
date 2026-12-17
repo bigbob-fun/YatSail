@@ -268,9 +268,12 @@ void KodiConnectionPrivate::closeConnection(bool reconnect)
         m_networkSession = 0;
     }
 
-    if (reconnect && m_active) {
-        m_reconnectTimer.start();
+    if (reconnect) {
+        // When inactive, setActive() connects again later
         m_connecting = true;
+        if (m_active) {
+            m_reconnectTimer.start();
+        }
     }
 
     m_connected = false;
