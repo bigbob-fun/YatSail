@@ -147,6 +147,17 @@ Dialog {
             }
 
             SectionHeader {
+                text: qsTr("Links")
+            }
+
+            TextSwitch {
+                id: youtubeWithSendToKodi
+                text: qsTr("Play YouTube links with SendToKodi")
+                description: qsTr("Instead of the YouTube add-on. Links from other websites always use the SendToKodi add-on.")
+                checked: settings.youtubeWithSendToKodi
+            }
+
+            SectionHeader {
                 text: qsTr("Phone calls")
             }
 
@@ -203,6 +214,7 @@ Dialog {
             settings.introStep = Settings.IntroStepDone
         }
         settings.preventDimEnabled = preventDimEnabled.checked
+        settings.youtubeWithSendToKodi = youtubeWithSendToKodi.checked
         settings.orientation = orientation.currentIndex
     }
 }

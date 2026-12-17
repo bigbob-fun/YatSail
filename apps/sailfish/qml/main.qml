@@ -126,6 +126,13 @@ ApplicationWindow {
         onFailed: Notices.show(qsTr("Cannot send the file to Kodi"), Notice.Long)
     }
 
+    Connections {
+        target: protocolManager
+        onAddonMissing: Notices.show(youtubeVideo ? qsTr("YouTube and SendToKodi add-ons missing in Kodi")
+                                             : qsTr("SendToKodi add-on missing in Kodi"),
+                                     Notice.Long)
+    }
+
     Keys.onVolumeDownPressed: {
         kodi.volumeDown()
     }

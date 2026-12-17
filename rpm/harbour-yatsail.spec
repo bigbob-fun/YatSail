@@ -14,7 +14,7 @@ Name:       harbour-yatsail
 %{?qtc_builddir:%define _builddir %qtc_builddir}
 
 Summary:    A remote control for Kodi with big buttons, based on Kodimote
-Version:    1.0.1
+Version:    1.1.0
 Release:    1
 Group:      Applications/Multimedia
 License:    GPLv3+

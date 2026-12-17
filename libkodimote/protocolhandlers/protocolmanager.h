@@ -24,6 +24,9 @@
 
 #include <QObject>
 #include <QHash>
+#include <QStringList>
+#include <QUrl>
+#include <QVariantMap>
 
 #include "protocolhandler.h"
 
@@ -41,13 +44,27 @@ public:
     inline void execute(const QString &uri) { execute(QUrl(uri)); }
     Q_INVOKABLE void execute(const QUrl &url);
 
+signals:
+    // Kodi has none of the add-ons that can play this link
+    void addonMissing(bool youtubeVideo);
+
 private slots:
     void connectedChanged(bool connected);
+    void addonReceived(const QVariantMap &rsp);
 
 private:
+    void requestAddon();
+
     QHash<QString, ProtocolHandler*> m_handlers;
 
     QUrl m_cache; // In case we need to wait for the user to connect first
+
+    // Link waiting for Kodi to tell which add-on is installed
+    QUrl m_link;
+    QString m_videoId; // Only for a YouTube video
+    bool m_youtube;
+    QStringList m_addons; // Add-ons that can play the link, the preferred one first
+    int m_addonRequestId;
 };
 
 #endif // PROTOCOLMANAGER_H

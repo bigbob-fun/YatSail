@@ -1181,6 +1181,18 @@
         <translation>Télécommande à boutons au lieu du pavé tactile</translation>
     </message>
     <message>
+        <source>Links</source>
+        <translation>Liens</translation>
+    </message>
+    <message>
+        <source>Play YouTube links with SendToKodi</source>
+        <translation>Lire les liens YouTube avec SendToKodi</translation>
+    </message>
+    <message>
+        <source>Instead of the YouTube add-on. Links from other websites always use the SendToKodi add-on.</source>
+        <translation>Au lieu de l’extension YouTube. Les liens des autres sites utilisent toujours l’extension SendToKodi.</translation>
+    </message>
+    <message>
         <location line="+6"/>
         <source>Prevent display blanking on keypad</source>
         <translation>Garder l&apos;écran allumé sur la télécommande</translation>
@@ -1376,6 +1388,14 @@
         <location filename="../apps/sailfish/qml/main.qml" line="+130"/>
         <source>Cannot send the file to Kodi</source>
         <translation>Impossible d’envoyer le fichier à Kodi</translation>
+    </message>
+    <message>
+        <source>YouTube and SendToKodi add-ons missing in Kodi</source>
+        <translation>Extensions YouTube et SendToKodi absentes de Kodi</translation>
+    </message>
+    <message>
+        <source>SendToKodi add-on missing in Kodi</source>
+        <translation>Extension SendToKodi absente de Kodi</translation>
     </message>
 </context>
 </TS>

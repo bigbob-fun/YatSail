@@ -81,6 +81,7 @@ SOURCES +=  kodi.cpp \
             mpris2/mprisapplication.cpp \
             protocolhandlers/protocolhandler.cpp \
             protocolhandlers/youtubeprotocolhandler.cpp \
+            protocolhandlers/sendtokodiprotocolhandler.cpp \
             protocolhandlers/protocolmanager.cpp \
             protocolhandlers/nativeprotocolhandler.cpp \
             fileserver.cpp \
@@ -149,6 +150,7 @@ HEADERS += libkodimote_global.h \
            mpris2/mprisapplication.h \
            protocolhandlers/protocolhandler.h \
            protocolhandlers/youtubeprotocolhandler.h \
+           protocolhandlers/sendtokodiprotocolhandler.h \
            protocolhandlers/protocolmanager.h \
            protocolhandlers/nativeprotocolhandler.h \
            fileserver.h \

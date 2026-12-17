@@ -225,6 +225,19 @@ void Settings::setArrowButtonsEnabled(bool enabled)
     emit arrowButtonsEnabledChanged();
 }
 
+bool Settings::youtubeWithSendToKodi() const
+{
+    QSettings settings;
+    return settings.value("YoutubeWithSendToKodi", false).toBool();
+}
+
+void Settings::setYoutubeWithSendToKodi(bool enabled)
+{
+    QSettings settings;
+    settings.setValue("YoutubeWithSendToKodi", enabled);
+    emit youtubeWithSendToKodiChanged();
+}
+
 bool Settings::preventDimEnabled() const
 {
     QSettings settings;
