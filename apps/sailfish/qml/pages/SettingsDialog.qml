@@ -22,6 +22,7 @@
  ****************************************************************************/
 import QtQuick 2.2
 import Sailfish.Silica 1.0
+import harbour.kodimote 1.0
 
 Dialog {
     allowedOrientations: appWindow.orientationSetting

@@ -2,6 +2,7 @@
 - Play links from other websites with the SendToKodi add-on
 - Setting to play YouTube links with SendToKodi instead of the YouTube add-on
 - Tell when the add-on needed for a link is not installed in Kodi
+- Fix saving the orientation and display blanking settings while the remote with buttons is used
 * Thu Dec 17 2026 COLIN Stephane <bigbob.fun@gmail.com> 1.0.1-1
 - Connect again when Kodi was closed while YatSail was in the background
 * Thu Dec 17 2026 COLIN Stephane <bigbob.fun@gmail.com> 1.0.0-3
