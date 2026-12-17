@@ -4,7 +4,15 @@ A remote control for [Kodi](https://kodi.tv) on Sailfish OS, based on [Kodimote]
 
 YatSail keeps everything Kodimote does and adds new screens, inspired by the layout of Yatse on Android.
 
-![Remote with buttons, touch pad and now playing screen](doc/screenshots/yatsail.png)
+## Screenshots
+
+| Remote with buttons | Touch pad | Now playing |
+|:---:|:---:|:---:|
+| <img src="doc/screenshots/remote.png" width="250" alt="Remote with buttons"> | <img src="doc/screenshots/touch-pad.png" width="250" alt="Touch pad"> | <img src="doc/screenshots/now-playing.png" width="250" alt="Now playing screen"> |
+
+| Main menu | Files of the phone |
+|:---:|:---:|
+| <img src="doc/screenshots/main-menu.png" width="250" alt="Main menu with the This phone entry"> | <img src="doc/screenshots/this-phone.png" width="250" alt="Folder of the phone with two selected videos"> |
 
 ## Added to Kodimote 2.2.4
 
